@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/client/settings/index.ts"],
+  "sourcesContent": [null],
+  "mappings": ";AAgCO,IAAM,yBAAyB,MAEjC,OAAO,8BAAqB;AAG1B,IAAM,mBAAmB,MAE3B,OAAO,6BAAoB;AAGzB,IAAM,uBAAuB,MAE/B,OAAO,iCAAwB;AAW7B,IAAM,0BAA0B,MAElC,OAAO,qCAA4B;",
+  "names": []
+}

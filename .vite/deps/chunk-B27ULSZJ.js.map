@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/components/ag-tag-tones.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/components/ag-tag.tsx"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;;;;;;;;;;AAOO,IAAM,aAA6C;EACxD,MAAM;EACN,MAAM;EACN,QACE;EACF,OACE;EACF,OACE;EACF,OACE;EACF,KAAK;;;;ACTD,SAAU,MAAM,EACpB,MACA,MAAM,OACN,UACA,WACA,GAAG,MAAK,GAKT;AACC,aACE,mBAAAA,MAAA,QAAA,EAAA,aACa,MACX,WAAW,GACT,wJACA,WAAW,IAAI,GACf,SAAS,GACV,GACG,OAAK,UAAA,CAER,UACC,mBAAAC,KAAA,QAAA,EAAA,eACc,QACZ,WAAU,4CAA2C,CAAA,IAErD,MACH,QAAQ,EAAA,CAAA;AAGf;",
+  "names": ["_jsxs", "_jsx"]
+}

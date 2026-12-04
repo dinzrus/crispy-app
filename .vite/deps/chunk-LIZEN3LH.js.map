@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-api-keys@1.0.0-beta.32_af3405c58378af817cd02dcfa16d9ccb/node_modules/@nocobase/app-plugin-api-keys/client/components/ui/checkbox.tsx"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;;;;;;;;;;;AAIA,SAAS,SAAS,EAChB,WACA,GAAG,MAAK,GACqB;AAC7B,aACE,mBAAAA,KAAC,oBAAkB,MAAI,EAAA,aACX,YACV,WAAW,GACT,21BACA,SAAS,GACV,GACG,OAAK,cAET,mBAAAA,KAAC,oBAAkB,WAAS,EAAA,aAChB,sBACV,WAAU,2EAAyE,cAEnF,mBAAAA,KAAC,OAAS,CAAA,CAAA,EAAG,CAAA,EACe,CAAA;AAGpC;",
+  "names": ["_jsx"]
+}

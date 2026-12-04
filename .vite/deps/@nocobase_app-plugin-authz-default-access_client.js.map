@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authz-default-access@1.0.0-beta.25_881bbd58d5f987dd7bf386ffd30f44bf/node_modules/@nocobase/app-plugin-authz-default-access/client/locales/index.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-authz-default-access@1.0.0-beta.25_881bbd58d5f987dd7bf386ffd30f44bf/node_modules/@nocobase/app-plugin-authz-default-access/client/service-provider.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-authz-default-access@1.0.0-beta.25_881bbd58d5f987dd7bf386ffd30f44bf/node_modules/@nocobase/app-plugin-authz-default-access/client/plugin.ts"],
+  "sourcesContent": [null, null, null],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAGA,IAAM,UAAyB;EAC7B,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;;AAGpC,IAAA,kBAAe;;;ACRT,IAAO,+BAAP,cAA4C,gBAAkC;EAA9E;;AACY,gCACd;;EAEc,OAAI;AAClB,SAAK,IAAI,UAAU,QAAQ,0BAA0B,EAAE,SAAS,IAAI;MAClE,KAAK;MACL,OAAO;QACL,KAAK;QACL,IAAI;;MAEN,OAAO;MACP,OAAO;QACL,UAAU,EAAE,MAAM,YAAY,IAAI,+BAA8B;QAChE,QAAQ;;MAEV,WAAW;KACZ;AACD,WAAO,QAAQ,QAAO;EACxB;;AAGF,IAAM,mBAAgE;EACpE;;AAGF,IAAA,2BAAe;;;ACxBf,IAAM,qBAA6C,mBAAmB;EACpE,aAAa;EACb;EACA;CACD;AAED,IAAA,iBAAe;",
+  "names": []
+}

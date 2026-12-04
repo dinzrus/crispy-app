@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/hooks/use-media-query.ts"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;AAAA,mBAAqC;AAG/B,SAAU,cAAc,OAAe,WAAW,OAAK;AAC3D,aAAO,mCACL,CAAC,aAAY;AACX,QAAI,OAAO,WAAW,eAAe,CAAC,OAAO;AAAY,aAAO,MAAK;MAAE;AACvE,UAAM,OAAO,OAAO,WAAW,KAAK;AACpC,SAAK,iBAAiB,UAAU,QAAQ;AACxC,WAAO,MAAM,KAAK,oBAAoB,UAAU,QAAQ;EAC1D,GACA,MACE,OAAO,WAAW,eAAe,CAAC,OAAO,aACrC,WACA,OAAO,WAAW,KAAK,EAAE,SAC/B,MAAM,QAAQ;AAElB;",
+  "names": []
+}

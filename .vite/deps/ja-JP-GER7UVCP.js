@@ -1,0 +1,271 @@
+import "./chunk-SNAQBZPT.js";
+
+// node_modules/.pnpm/@nocobase+app-plugin-notification@2.0.0-beta.14_b065ce1ce42168ae2b8a1eca1e255649/node_modules/@nocobase/app-plugin-notification/dist/client/locales/ja-JP.js
+var jaJP = {
+  templates: {
+    title: "通知テンプレート",
+    coverage: "システムが自動的に送信する通知と、その内容です。ワークフローやカスタムコードから送信される通知は表示されない場合があります。このページは閲覧専用です。",
+    filters: "テンプレートを絞り込む",
+    search: "テンプレートを検索",
+    category: "カテゴリ",
+    channel: "チャネル",
+    all: "すべて",
+    details: "テンプレートの詳細",
+    close: "閉じる",
+    providedBy: "提供元: {{name}}",
+    trigger: "送信のタイミング",
+    recipients: "送信先",
+    businessRule: "送信条件",
+    languagePolicy: "言語",
+    combined: "1 通の通知にすべての言語（{{languages}}）が含まれます。受信者全員が同じ内容を受け取ります。",
+    singleLocale: "{{language}}のみで送信されます。",
+    status: "送信チャネル",
+    statusHelp: "各チャネルが設定済みかどうかを表示します。接続のテストや、通知が届くことの確認は行いません。",
+    configured: "設定済み",
+    unconfigured: "未設定",
+    enabled: "オン",
+    disabled: "オフ",
+    variables: "変数",
+    variablesHelp: "通知の送信時に実際の値に置き換えられるプレースホルダーです。",
+    language: "言語",
+    synthetic: "架空のサンプルデータを使用します。プレビューで通知が送信されることはありません。",
+    definition: "変数を含むテンプレート",
+    preview: "プレビュー",
+    html: "HTML 版（コードとして表示）",
+    technical: "技術情報",
+    templateId: "テンプレート ID",
+    package: "パッケージ",
+    channelNames: "チャネル名",
+    channelTypes: {
+      inApp: "アプリ内メッセージ",
+      email: "メール"
+    },
+    loading: "読み込み中…",
+    failed: "テンプレートを読み込めませんでした。",
+    forbidden: "通知テンプレートを表示する権限がありません。",
+    notFound: "このテンプレートはもう存在しません。",
+    retry: "再試行",
+    empty: "通知テンプレートはまだありません。",
+    noResults: "条件に一致するテンプレートはありません。"
+  },
+  logs: {
+    deliveryOperations: "配送業務",
+    recipeDescription: "各チャネルのハンドオフとすべてのプロバイダーの試行をトレースします。",
+    redacted: "メッセージ本文、受信者、リーストークンは編集されます。",
+    providerAttempts: "プロバイダーの試行",
+    eyebrow: "通知",
+    title: "通知ログ",
+    description: "通知配信とすべてのプロバイダーの試行を追跡します。メッセージ本文、受信者、およびリース トークンは編集されます。",
+    refreshing: "爽やか…",
+    refresh: "更新",
+    deliveriesShown: "配送状況を表示",
+    needAttention: "注意が必要です",
+    unavailable: "ログが利用できません",
+    recent: "最近のお知らせ",
+    loading: "配信履歴を読み込み中…",
+    emptyTitle: "まだ納品されていません",
+    emptyDescription: "通知が送信された後、配信記録がここに表示されます。",
+    expand: "拡張通知",
+    collapse: "通知を折りたたむ",
+    noDeliveries: "配達記録はありません。",
+    noAttempts: "試みは記録されていない。",
+    columns: {
+      source: "ソース",
+      notificationId: "通知ID",
+      status: "状態",
+      deliveries: "配送",
+      created: "作成しました",
+      channel: "チャンネル",
+      provider: "プロバイダー",
+      attempts: "試み",
+      updated: "更新しました"
+    }
+  },
+  status: {
+    pending: "保留中",
+    processing: "加工",
+    completed: "完了しました",
+    partial: "部分的",
+    failed: "失敗しました",
+    unknown: "不明",
+    preparing: "準備中",
+    submitting: "送信中",
+    retrying: "再試行中",
+    accepted: "承認されました"
+  },
+  errors: {
+    requestFailed: "通知リクエストが失敗しました。",
+    inAppRecipientNotFound: "アプリ内通知の受信者が存在しません。"
+  },
+  common: {
+    close: "閉じる",
+    cancel: "キャンセル"
+  },
+  nav: {
+    notifications: "通知",
+    notificationsDescription: "チャネル、通知の種類、配信ログ。",
+    preferencesDescription: "通知の種類ごとに受け取り方法を選びます。"
+  },
+  authorization: {
+    section: "メッセージ",
+    title: "通知",
+    read: "表示",
+    manage: "管理"
+  },
+  settings: {
+    title: "通知",
+    description: "通知が使うチャネル、システムが送る通知の種類、すべての配信。チャネルは config.yml で設定します。テスト送信と再試行以外は読み取り専用です。",
+    tabs: {
+      channels: "チャネル",
+      kinds: "通知の種類",
+      deliveries: "配信ログ"
+    },
+    loading: "読み込み中…",
+    retryLoad: "再試行",
+    errors: {
+      forbidden: "通知設定を表示する権限がありません。",
+      notFound: "この項目はもう存在しません。",
+      failed: "読み込めませんでした。接続を確認して再試行してください。"
+    }
+  },
+  channels: {
+    configuration: "Configuration",
+    builtin: "Built in · no setup required",
+    guideTitle: "Add or change a channel",
+    promptTitle: "Development agent prompt",
+    copyPrompt: "Copy prompt",
+    copied: "Prompt copied.",
+    manualCopy: "Select the prompt and copy it manually.",
+    agentPrompt: "Configure {{type}} in this NocoBase application. Check the installed notification plugins and use the application configuration mechanism for {{fields}}. Map secrets explicitly from the deployment environment. Keep credentials out of version control. Explain which files and environment variables change, how to restart, and who will receive the channel test.",
+    retryPrompt: "Review notification.retry in config.yml. Set maxAttempts (including the initial attempt) and intervalMs to the requested values. Explain the resulting number of retries and how to apply the configuration.",
+    failureSummary: "Failed deliveries in the last 24 hours: {{count}}.",
+    guideTypes: {
+      email: "Email",
+      "feishu-webhook": "Feishu group",
+      "dingtalk-webhook": "DingTalk group",
+      "web-push": "Browser push",
+      sms: "SMS",
+      retry: "Retry policy"
+    },
+    title: "チャネル",
+    failing: "{{channel}} は過去 24 時間に {{count}} 回失敗しました。",
+    showFailures: "失敗を表示",
+    empty: "チャネルが設定されていません。config.yml の notification.channels に追加してください。",
+    columns: {
+      name: "チャネル",
+      type: "種類と設定",
+      contributor: "提供元",
+      last24h: "過去 24 時間"
+    },
+    reachesUsers: "ユーザーに届く",
+    groupOnly: "グループまたは固定アドレスのみ",
+    disabled: "無効",
+    failedCount: "失敗 {{count}}",
+    acceptedCount: "受付 {{count}}",
+    test: "テスト",
+    fromConfig: "config.yml から",
+    fromDefault: "既定値",
+    delivery: {
+      title: "配信",
+      retry: "再試行",
+      noRetry: "失敗時の自動再試行なし",
+      retryValue: "最大 {{count}} 回、{{seconds}} 秒間隔",
+      retryHint: "config.yml の notification.retry で設定します。",
+      jobs: "ジョブ",
+      jobsHint: "配信はこの設定のバックグラウンドジョブで実行されます。"
+    },
+    howTo: "チャネルの追加方法",
+    howToHint: "config.yml の notification.channels にチャネルを追加し、アプリケーションを再起動します。チャネルの種類はインストール済みのプラグインが提供します。秘密情報は環境変数に置いてください。",
+    testTitle: "{{channel}} をテスト",
+    testToYou: "あなた自身のアカウントまたはデバイスにだけテスト通知を送ります。配信ログに記録されます。",
+    testToGroup: "このチャネルに設定されたグループまたはアドレスにテストメッセージを 1 件送ります。配信ログに記録されます。",
+    testSend: "テストを送信",
+    testSent: "テスト記録 {{id}}",
+    testFailed: "テストを送信できませんでした。"
+  },
+  kinds: {
+    policies: {
+      required: "必須",
+      on: "既定でオン",
+      off: "既定でオフ"
+    },
+    adjustable: "ユーザーが変更可能：{{channels}}",
+    notAdjustable: "ユーザーは変更できません",
+    sentDirectly: "設定されたチャネルへ直接送信",
+    sentLast7Days: "7 日間で {{count}} 件送信",
+    policyTitle: "チャネルの方針",
+    personCanChange: "ユーザーが変更可能"
+  },
+  channelTypes: {
+    "in-app": "アプリ内メッセージ",
+    email: "メール",
+    "web-push": "ブラウザープッシュ",
+    sms: "SMS",
+    im: "グループチャット"
+  },
+  deliveries: {
+    filters: "配信を絞り込む",
+    outcome: "結果",
+    all: "すべて",
+    outcomes: {
+      failed: "失敗",
+      retrying: "再試行中",
+      unknown: "結果不明",
+      pending: "待機中",
+      accepted: "受付済み"
+    },
+    channel: "チャネル",
+    kind: "通知の種類",
+    time: "時間",
+    ranges: {
+      "24h": "過去 24 時間",
+      "7d": "過去 7 日間",
+      "30d": "過去 30 日間",
+      all: "全期間"
+    },
+    search: "受信者またはソース ID",
+    columns: {
+      time: "時間",
+      notification: "通知",
+      channel: "チャネル",
+      recipient: "受信者",
+      result: "結果",
+      attempts: "試行"
+    },
+    directSend: "直接送信",
+    loadMore: "さらに読み込む",
+    empty: "条件に一致する配信はありません。",
+    details: "配信の詳細",
+    source: "ソース",
+    idempotencyKey: "冪等キー",
+    nextRun: "次の試行",
+    lastError: "直近のエラー",
+    unknownHint: "プロバイダーが結果を確認していません。届いている可能性があり、再試行すると重複して送られることがあります。",
+    attempts: "試行",
+    attempt: "試行 {{sequence}}",
+    noAttempts: "まだ試行はありません。",
+    audits: "再試行の監査",
+    retry: "再試行",
+    retryHint: "失敗した配信だけ再試行できます。",
+    retryTitle: "配信を再試行",
+    retryDescription: "{{channel}} でこの配信をもう一度送ります。理由は再試行の監査に記録されます。",
+    reason: "理由",
+    retryFailed: "配信を再試行できませんでした。"
+  },
+  preferences: {
+    title: "通知",
+    description: "通知の種類ごとに受け取る場所を選びます。変更は自動保存されます。",
+    notification: "通知",
+    required: "常に送信",
+    requiredHint: "必須のチャネルは通知ポリシーで指定されます。",
+    emailHint: "メールはアカウントのメールアドレスに届きます。",
+    pushHint: "ブラウザープッシュは下でオンにしたデバイスに届きます。",
+    empty: "選択できる通知はまだありません。",
+    saveFailed: "保存できませんでした。"
+  }
+};
+var ja_JP_default = jaJP;
+export {
+  ja_JP_default as default
+};
+//# sourceMappingURL=ja-JP-GER7UVCP.js.map

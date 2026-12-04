@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-foundation@0.1.0-beta.24_2ea1859ab42cca7cd03f08f1d4c80f64/node_modules/@nocobase/app-plugin-foundation/shared/access.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-foundation@0.1.0-beta.24_2ea1859ab42cca7cd03f08f1d4c80f64/node_modules/@nocobase/app-plugin-foundation/shared/plugins.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-foundation@0.1.0-beta.24_2ea1859ab42cca7cd03f08f1d4c80f64/node_modules/@nocobase/app-plugin-foundation/client/api.ts"],
+  "sourcesContent": [null, null, null],
+  "mappings": ";;;;;;;AAOO,IAAM,qBAAqB;AAG3B,IAAM,uBAAuB;AAU7B,IAAM,sBAAsB;AAG5B,IAAM,iBAMT;EACF,UAAU,EAAE,MAAM,YAAY,IAAI,oBAAmB;EACrD,QAAQ;;;;AC4BJ,SAAU,oBAAoB,aAAmB;AACrD,SAAO,yEAAyE,KAC9E,WAAW;AAEf;AAEA,IAAM,kBAAkB;AAGlB,SAAU,kBAAkB,aAAmB;AACnD,SAAO,YAAY,WAAW,eAAe,IACzC,YAAY,MAAM,gBAAgB,MAAM,IACxC;AACN;;;ACrDM,SAAU,aAAU;AACxB,QAAM,MAAM,aAAY;AACxB,QAAM,EAAE,QAAO,IAAK,qBAAoB;AACxC,QAAM,UAAU,QAAQ,qBAAqB,CAAA,GAC1C,IAAI,CAAC,EAAE,YAAW,MAAO,WAAW,EACpC,OAAO,mBAAmB;AAC7B,SAAO,SAAS;IACd,UAAU,CAAC,cAAc,WAAW,MAAM;IAC1C,SAAS,MACP,IAAI,QAA2B;MAC7B,MAAM,GAAG,oBAAoB;MAC7B,OAAO,EAAE,OAAM;KAChB;IACH,OAAO;IACP,sBAAsB;GACvB;AACH;",
+  "names": []
+}

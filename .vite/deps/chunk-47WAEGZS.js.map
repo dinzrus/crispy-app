@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/components/ui/collapsible.tsx"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;;;;;AAGA,SAAS,YAAY,EACnB,GAAG,MAAK,GACwB;AAChC,aAAO,mBAAAA,KAAC,oBAAqB,MAAI,EAAA,aAAW,eAAa,GAAK,MAAK,CAAA;AACrE;AAEA,SAAS,mBAAmB,EAC1B,GAAG,MAAK,GAC2B;AACnC,aACE,mBAAAA,KAAC,oBAAqB,SAAO,EAAA,aAAW,uBAAqB,GAAK,MAAK,CAAA;AAE3E;AAEA,SAAS,mBAAmB,EAC1B,GAAG,MAAK,GACyB;AACjC,aACE,mBAAAA,KAAC,oBAAqB,OAAK,EAAA,aAAW,uBAAqB,GAAK,MAAK,CAAA;AAEzE;",
+  "names": ["_jsx"]
+}

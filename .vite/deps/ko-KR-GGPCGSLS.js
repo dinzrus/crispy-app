@@ -1,0 +1,24 @@
+import "./chunk-SNAQBZPT.js";
+
+// node_modules/.pnpm/@nocobase+app-plugin-authz-sharing-rules@1.0.0-beta.24_881bbd58d5f987dd7bf386ffd30f44bf/node_modules/@nocobase/app-plugin-authz-sharing-rules/dist/locales/ko-KR.js
+var koKR = {
+  audit: {
+    operations: {
+      createRule: "공유 규칙 만들기",
+      updateRule: "공유 규칙 수정",
+      deleteRule: "공유 규칙 삭제"
+    }
+  }
+};
+var ko_KR_default = koKR;
+
+// node_modules/.pnpm/@nocobase+app-plugin-authz-sharing-rules@1.0.0-beta.24_881bbd58d5f987dd7bf386ffd30f44bf/node_modules/@nocobase/app-plugin-authz-sharing-rules/dist/client/locales/ko-KR.js
+var koKR2 = {
+  ...ko_KR_default,
+  resourceTitle: "공유 규칙"
+};
+var ko_KR_default2 = koKR2;
+export {
+  ko_KR_default2 as default
+};
+//# sourceMappingURL=ko-KR-GGPCGSLS.js.map

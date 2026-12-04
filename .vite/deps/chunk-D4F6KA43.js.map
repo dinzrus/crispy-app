@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/components/page-container.tsx", "../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/components/page-header.tsx"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;;;;;;;;AAaM,SAAU,cAAc,EAC5B,WACA,GAAG,MAAK,GACW;AACnB,aACE,mBAAAA,KAAA,WAAA,EACE,WAAW,GAAG,sCAAsC,SAAS,GAAC,GAC1D,MAAK,CAAA;AAGf;;;;ACTM,SAAU,WAAW,EACzB,SACA,aACA,MAAK,GACW;AAChB,aACE,oBAAAC,MAAA,UAAA,EAAQ,WAAU,sEAAoE,UAAA,KACpF,oBAAAA,MAAA,OAAA,EAAK,WAAU,WAAS,UAAA,KACtB,oBAAAC,KAAA,MAAA,EAAI,WAAU,sDAAoD,UAC/D,MAAK,CAAA,GAEP,kBACC,oBAAAA,KAAA,KAAA,EAAG,WAAU,kDAAgD,UAC1D,YAAW,CAAA,IAEZ,IAAI,EAAA,CAAA,GAET,cACC,oBAAAA,KAAA,OAAA,EAAK,WAAU,oCAAkC,UAAE,QAAO,CAAA,IACxD,IAAI,EAAA,CAAA;AAGd;",
+  "names": ["_jsx", "_jsxs", "_jsx"]
+}

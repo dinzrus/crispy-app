@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/locales/ja-JP.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/client/locales/ja-JP.ts"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;;;AAIA,IAAM,OAAoC;EACxC,OAAO;IACL,YAAY;MACV,qBAAqB;MACrB,qBAAqB;MACrB,uBAAuB;MACvB,qBAAqB;MACrB,qBAAqB;;;EAGzB,UAAU;IACR,OAAO;IACP,MAAM;IACN,UAAU;IACV,gBAAgB;IAChB,OAAO;;EAET,SAAS;IACP,mBAAmB;IACnB,SAAS;MACP,QAAQ;MACR,WAAW;MACX,MAAM;MACN,QAAQ;MACR,QAAQ;MACR,QAAQ;MACR,QAAQ;;IAEV,iBAAiB;MACf,eAAe;;IAEjB,OAAO;MACL,KAAK;MACL,gBACE;;IAEJ,UAAU;MACR,mBAAmB;MACnB,2BAA2B;;IAE7B,cAAc;MACZ,eAAe;MACf,0BACE;MACF,MAAM;;IAER,sBAAsB;MACpB,YAAY;MACZ,aAAa;MACb,iBAAiB;MACjB,cAAc;MACd,kBAAkB;;;;AAKxB,IAAA,gBAAe;;;ACrDf,IAAMA,QAAoC;EACxC,OAAO,cAAY;;EAEnB,GAAG;EACH;EACA,gBAAgB;IACd,SAAS;MACP,MAAM;MACN,QAAQ;;;EAGZ,UAAU;IACR,OAAO;IACP,MAAM;IACN,UAAU;IACV,gBAAgB;IAChB,OAAO;;EAET,SAAS;IACP,mBAAmB;IACnB,SAAS;MACP,QAAQ;MACR,WAAW;MACX,MAAM;MACN,QAAQ;MACR,QAAQ;MACR,QAAQ;MACR,QAAQ;;IAEV,iBAAiB;MACf,eAAe;;IAEjB,OAAO;MACL,KAAK;MACL,gBACE;;IAEJ,UAAU;MACR,mBAAmB;MACnB,2BAA2B;;IAE7B,cAAc;MACZ,eAAe;MACf,0BACE;MACF,MAAM;;IAER,sBAAsB;MACpB,YAAY;MACZ,aAAa;MACb,iBAAiB;MACjB,cAAc;MACd,kBAAkB;;;;AAKxB,IAAAC,iBAAeD;",
+  "names": ["jaJP", "ja_JP_default"]
+}

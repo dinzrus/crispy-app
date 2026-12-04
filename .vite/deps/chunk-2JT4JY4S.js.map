@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-mail@1.0.0-beta.33_da8b06b9014e2f3c56f4b1533c7b0f52/node_modules/@nocobase/app-plugin-mail/shared/access.ts"],
+  "sourcesContent": [null],
+  "mappings": ";AAqBO,IAAM,qBAAqB;AAWlC,SAAS,YACP,MACA,IACA,QAAc;AAEd,SAAO,OAAO,OAAO;IACnB,UAAU,OAAO,OAAO,EAAE,MAAM,GAAE,CAAE;IACpC;GACD;AACH;AAEO,IAAM,sBAAsB;AAC5B,IAAM,qBAAqB;AAC3B,IAAM,qBAAqB;AAK3B,IAAM,cAWT,OAAO,OAAO;EAChB,WAAW,YAAY,QAAQ,qBAAqB,QAAQ;EAC5D,UAAU,YAAY,oBAAoB,oBAAoB,MAAM;EACpE,aAAa,YAAY,oBAAoB,oBAAoB,SAAS;EAC1E,cAAc,YAAY,YAAY,oBAAoB,MAAM;EAChE,gBAAgB,YAAY,YAAY,oBAAoB,QAAQ;CACrE;",
+  "names": []
+}

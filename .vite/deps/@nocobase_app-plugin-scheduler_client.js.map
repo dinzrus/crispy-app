@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-scheduler@1.0.0-beta.30_78e5b8d900bcc8c80abe24d0643fa592/node_modules/@nocobase/app-plugin-scheduler/client/locales/index.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-scheduler@1.0.0-beta.30_78e5b8d900bcc8c80abe24d0643fa592/node_modules/@nocobase/app-plugin-scheduler/client/plugin.ts"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;;;;;;;AAGA,IAAM,UAAyB;EAC7B,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;EAClC,SAAS,MAAM,OAAO,qBAAY;;AAGpC,IAAA,kBAAe;;;ACNf,IAAM,YAAoC,mBAAmB;EAC3D,aAAa;EACb;EACA,QAAQ,CAAC,uBAAuB;CACjC;AAED,IAAA,iBAAe;",
+  "names": []
+}

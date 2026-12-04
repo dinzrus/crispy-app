@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/chat/redirect.tsx"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAKA,mBAAqD;AAKvC,SAAP,eAA6B;AAClC,QAAM,EAAE,eAAc,IAAK,UAAS;AACpC,QAAM,WAAW,YAAW;AAC5B,QAAM,EAAE,WAAW,SAAQ,IAAK,aAAY;AAC5C,QAAM,iBAAa,qBAAO,KAAK;AAE/B,8BAAU,MAAK;AAhBjB;AAiBI,QAAI,CAAC,aAAa,WAAW;AAAS;AACtC,eAAW,UAAU;AACrB,QAAI,mBAAmB;AAAW,eAAS,EAAE,MAAM,UAAS,CAAE;;AAE5D,eAAS;QACP,MAAM;QACN,gBAAgB,mBAAmB,QAAQ,OAAO;OACnD;AAEH,UAAM,UAAS,YAAO,QAAQ,UAAf,mBAAkD,QAAO;AACxE,QAAI,QAAQ;AAAG,WAAK,SAAS,EAAE;;AAC1B,WAAK,SAAS,KAAK,EAAE,SAAS,KAAI,CAAE;EAC3C,GAAG,CAAC,WAAW,gBAAgB,UAAU,QAAQ,CAAC;AAElD,SAAO;AACT;",
+  "names": []
+}

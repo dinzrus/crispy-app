@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/hooks/use-access.ts"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;AAOM,SAAU,WACd,MACA,QAAsB;AAEtB,SAAO,OAAO,EAAE,UAAU,EAAE,MAAM,YAAY,IAAI,KAAI,GAAI,OAAM,CAAE,EAAE;AACtE;",
+  "names": []
+}

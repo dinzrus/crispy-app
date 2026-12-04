@@ -1,0 +1,271 @@
+import "./chunk-SNAQBZPT.js";
+
+// node_modules/.pnpm/@nocobase+app-plugin-notification@2.0.0-beta.14_b065ce1ce42168ae2b8a1eca1e255649/node_modules/@nocobase/app-plugin-notification/dist/client/locales/ko-KR.js
+var koKR = {
+  templates: {
+    title: "알림 템플릿",
+    coverage: "시스템이 자동으로 보내는 알림과 그 내용입니다. 워크플로나 사용자 지정 코드로 보내는 알림은 표시되지 않을 수 있습니다. 이 페이지는 보기 전용입니다.",
+    filters: "템플릿 필터",
+    search: "템플릿 검색",
+    category: "분류",
+    channel: "채널",
+    all: "전체",
+    details: "템플릿 상세",
+    close: "닫기",
+    providedBy: "제공: {{name}}",
+    trigger: "보내는 시점",
+    recipients: "받는 사람",
+    businessRule: "발송 조건",
+    languagePolicy: "언어",
+    combined: "하나의 알림에 모든 언어({{languages}})가 포함됩니다. 모든 수신자가 같은 내용을 받습니다.",
+    singleLocale: "{{language}}로만 보냅니다.",
+    status: "발송 채널",
+    statusHelp: "각 채널이 설정되었는지만 보여 줍니다. 연결을 테스트하거나 알림이 전달되는지 확인하지는 않습니다.",
+    configured: "설정됨",
+    unconfigured: "설정 안 됨",
+    enabled: "켜짐",
+    disabled: "꺼짐",
+    variables: "변수",
+    variablesHelp: "알림을 보낼 때 실제 값으로 바뀌는 자리 표시자입니다.",
+    language: "언어",
+    synthetic: "가상의 샘플 데이터를 사용합니다. 미리 보기로는 알림이 발송되지 않습니다.",
+    definition: "변수가 포함된 템플릿",
+    preview: "미리 보기",
+    html: "HTML 버전(코드로 표시)",
+    technical: "기술 정보",
+    templateId: "템플릿 ID",
+    package: "패키지",
+    channelNames: "채널 이름",
+    channelTypes: {
+      inApp: "앱 내 메시지",
+      email: "이메일"
+    },
+    loading: "불러오는 중…",
+    failed: "템플릿을 불러올 수 없습니다.",
+    forbidden: "알림 템플릿을 볼 권한이 없습니다.",
+    notFound: "이 템플릿은 더 이상 존재하지 않습니다.",
+    retry: "다시 시도",
+    empty: "아직 알림 템플릿이 없습니다.",
+    noResults: "필터 조건에 맞는 템플릿이 없습니다."
+  },
+  logs: {
+    deliveryOperations: "발송 작업",
+    recipeDescription: "각 채널 전달과 모든 제공자 시도를 추적합니다.",
+    redacted: "메시지 본문, 수신자, 임대 토큰은 가려집니다.",
+    providerAttempts: "제공자 시도",
+    eyebrow: "알림",
+    title: "알림 로그",
+    description: "알림 발송과 모든 제공자 시도를 추적합니다. 메시지 본문, 수신자, 임대 토큰은 가려집니다.",
+    refreshing: "새로 고치는 중…",
+    refresh: "새로 고침",
+    deliveriesShown: "표시된 발송",
+    needAttention: "확인 필요",
+    unavailable: "로그를 사용할 수 없음",
+    recent: "최근 알림",
+    loading: "발송 기록을 불러오는 중…",
+    emptyTitle: "아직 발송 기록이 없습니다",
+    emptyDescription: "알림을 보내면 발송 기록이 여기에 표시됩니다.",
+    expand: "알림 펼치기",
+    collapse: "알림 접기",
+    noDeliveries: "기록된 발송이 없습니다.",
+    noAttempts: "기록된 시도가 없습니다.",
+    columns: {
+      source: "출처",
+      notificationId: "알림 ID",
+      status: "상태",
+      deliveries: "발송",
+      created: "생성됨",
+      channel: "채널",
+      provider: "제공자",
+      attempts: "시도",
+      updated: "업데이트됨"
+    }
+  },
+  status: {
+    pending: "대기 중",
+    processing: "처리 중",
+    completed: "완료",
+    partial: "일부 완료",
+    failed: "실패",
+    unknown: "알 수 없음",
+    preparing: "준비 중",
+    submitting: "제출 중",
+    retrying: "재시도 중",
+    accepted: "접수됨"
+  },
+  errors: {
+    requestFailed: "알림 요청에 실패했습니다.",
+    inAppRecipientNotFound: "앱 내 알림 수신자가 존재하지 않습니다."
+  },
+  common: {
+    close: "Close",
+    cancel: "Cancel"
+  },
+  nav: {
+    notifications: "알림",
+    notificationsDescription: "Channels, notification kinds and the delivery log.",
+    preferencesDescription: "Choose how you receive each kind of notification."
+  },
+  authorization: {
+    section: "메시지",
+    title: "알림",
+    read: "보기",
+    manage: "관리"
+  },
+  settings: {
+    title: "알림",
+    description: "The channels notifications go out on, the kinds the system sends, and every delivery. Channels are set in config.yml; this page is read-only apart from test sends and retries.",
+    tabs: {
+      channels: "Channels",
+      kinds: "Notification kinds",
+      deliveries: "Delivery log"
+    },
+    loading: "Loading…",
+    retryLoad: "Retry",
+    errors: {
+      forbidden: "You do not have permission to view notification settings.",
+      notFound: "This item no longer exists.",
+      failed: "Could not load. Check your connection and retry."
+    }
+  },
+  channels: {
+    configuration: "Configuration",
+    builtin: "Built in · no setup required",
+    guideTitle: "Add or change a channel",
+    promptTitle: "Development agent prompt",
+    copyPrompt: "Copy prompt",
+    copied: "Prompt copied.",
+    manualCopy: "Select the prompt and copy it manually.",
+    agentPrompt: "Configure {{type}} in this NocoBase application. Check the installed notification plugins and use the application configuration mechanism for {{fields}}. Map secrets explicitly from the deployment environment. Keep credentials out of version control. Explain which files and environment variables change, how to restart, and who will receive the channel test.",
+    retryPrompt: "Review notification.retry in config.yml. Set maxAttempts (including the initial attempt) and intervalMs to the requested values. Explain the resulting number of retries and how to apply the configuration.",
+    failureSummary: "Failed deliveries in the last 24 hours: {{count}}.",
+    guideTypes: {
+      email: "Email",
+      "feishu-webhook": "Feishu group",
+      "dingtalk-webhook": "DingTalk group",
+      "web-push": "Browser push",
+      sms: "SMS",
+      retry: "Retry policy"
+    },
+    title: "Channels",
+    failing: "Failed deliveries on {{channel}} in the last 24 hours: {{count}}.",
+    showFailures: "Show failures",
+    empty: "No channels are configured. Add one under notification.channels in config.yml.",
+    columns: {
+      name: "Channel",
+      type: "Type and configuration",
+      contributor: "Provided by",
+      last24h: "Last 24 hours"
+    },
+    reachesUsers: "Reaches users",
+    groupOnly: "Group or address only",
+    disabled: "Disabled",
+    failedCount: "{{count}} failed",
+    acceptedCount: "{{count}} accepted",
+    test: "Test",
+    fromConfig: "From config.yml",
+    fromDefault: "Default",
+    delivery: {
+      title: "Delivery",
+      retry: "Retries",
+      noRetry: "No automatic retry after failure",
+      retryValue: "Up to {{count}} attempts, {{seconds}} s apart",
+      retryHint: "Set with notification.retry in config.yml.",
+      jobs: "Jobs",
+      jobsHint: "Deliveries run as background jobs on this configuration."
+    },
+    howTo: "Channel configuration guide",
+    howToHint: "Add a channel under notification.channels in config.yml and restart the application. A channel type comes from an installed plugin; secrets belong in environment variables.",
+    testTitle: "Test {{channel}}",
+    testToYou: "Sends a test notification to you only, on your own account or devices. It appears in the delivery log.",
+    testToGroup: "Sends one test message to the group or address this channel is set up with. It appears in the delivery log.",
+    testSend: "Send test",
+    testSent: "Test request {{id}}",
+    testFailed: "The test could not be sent."
+  },
+  kinds: {
+    policies: {
+      required: "Always",
+      on: "On by default",
+      off: "Off by default"
+    },
+    adjustable: "People can change: {{channels}}",
+    notAdjustable: "People cannot change it",
+    sentDirectly: "Sent directly to configured channels",
+    sentLast7Days: "Sent {{count}} in 7 days",
+    policyTitle: "Channel policy",
+    personCanChange: "each person can change it"
+  },
+  channelTypes: {
+    "in-app": "In-app messages",
+    email: "Email",
+    "web-push": "Browser push",
+    sms: "SMS",
+    im: "Group chat"
+  },
+  deliveries: {
+    filters: "Filter deliveries",
+    outcome: "Result",
+    all: "All",
+    outcomes: {
+      failed: "Failed",
+      retrying: "Retrying",
+      unknown: "Result unknown",
+      pending: "Pending",
+      accepted: "Accepted"
+    },
+    channel: "Channel",
+    kind: "Notification kind",
+    time: "Time",
+    ranges: {
+      "24h": "Last 24 hours",
+      "7d": "Last 7 days",
+      "30d": "Last 30 days",
+      all: "All time"
+    },
+    search: "Recipient or source ID",
+    columns: {
+      time: "Time",
+      notification: "Notification",
+      channel: "Channel",
+      recipient: "Recipient",
+      result: "Result",
+      attempts: "Attempts"
+    },
+    directSend: "Direct send",
+    loadMore: "Load more",
+    empty: "No deliveries match these filters.",
+    details: "Delivery details",
+    source: "Source",
+    idempotencyKey: "Idempotency key",
+    nextRun: "Next attempt",
+    lastError: "Last error",
+    unknownHint: "The provider did not confirm the result. It may have been delivered; retrying could send it twice.",
+    attempts: "Attempts",
+    attempt: "Attempt {{sequence}}",
+    noAttempts: "No attempts yet.",
+    audits: "Retry audit",
+    retry: "Retry",
+    retryHint: "Only failed deliveries can be retried.",
+    retryTitle: "Retry delivery",
+    retryDescription: "Sends this delivery again on {{channel}}. The reason is kept in the retry audit.",
+    reason: "Reason",
+    retryFailed: "The delivery could not be retried."
+  },
+  preferences: {
+    title: "알림",
+    description: "Choose where you receive each kind of notification. Changes are saved automatically.",
+    notification: "Notification",
+    required: "Always sent",
+    requiredHint: "Required channels are set by the notification policy.",
+    emailHint: "Email goes to your account email address.",
+    pushHint: "Browser push reaches the devices you turned it on for below.",
+    empty: "There are no notifications you can choose for yet.",
+    saveFailed: "Your choice could not be saved."
+  }
+};
+var ko_KR_default = koKR;
+export {
+  ko_KR_default as default
+};
+//# sourceMappingURL=ko-KR-BMGXLPET.js.map

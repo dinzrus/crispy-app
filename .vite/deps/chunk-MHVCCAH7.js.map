@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authentication@2.0.0-beta.28_c5af9617861632aa0640e275ff6a2f43/node_modules/@nocobase/app-plugin-authentication/client/components/ui/input.tsx", "../../node_modules/.pnpm/@nocobase+app-plugin-authentication@2.0.0-beta.28_c5af9617861632aa0640e275ff6a2f43/node_modules/@nocobase/app-plugin-authentication/client/components/ui/label.tsx"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;;;;;;;;;;;AAKA,SAASA,OAAM,EACb,WACA,MACA,GAAG,MAAK,GACsB;AAC9B,aACE,mBAAAC,KAAC,OAAc,EACb,MAAU,aACA,SACV,WAAW,GACT,+oBACA,SAAS,GACV,GACG,MAAK,CAAA;AAGf;A;;;ACjBA,SAAS,MAAM,EACb,WACA,GAAG,MAAK,GACsB;AAC9B,aACE,oBAAAC,KAAA,SAAA,EAAA,aACY,SACV,WAAW,GACT,uNACA,SAAS,GACV,GACG,MAAK,CAAA;AAGf;",
+  "names": ["Input", "_jsx", "_jsx"]
+}

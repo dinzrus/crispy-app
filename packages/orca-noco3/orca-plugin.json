@@ -1,0 +1,40 @@
+{
+  "manifestVersion": 2,
+  "id": "noco3-app",
+  "name": "NocoBase Expense Book",
+  "version": "0.1.0",
+  "description": "Starts, checks and stops the Crispy Chicken & Balbacua expense book from Orca.",
+  "engines": {
+    "orca": ">=1.4.259"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "commands": [
+      {
+        "id": "noco3.start",
+        "title": "NocoBase: Start the app"
+      },
+      {
+        "id": "noco3.status",
+        "title": "NocoBase: Check whether the app is running"
+      },
+      {
+        "id": "noco3.stop",
+        "title": "NocoBase: Stop the app"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "terminal:send"
+    },
+    {
+      "kind": "notifications:show"
+    }
+  ]
+}

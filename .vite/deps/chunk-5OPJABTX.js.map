@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-api-keys@1.0.0-beta.32_af3405c58378af817cd02dcfa16d9ccb/node_modules/@nocobase/app-plugin-api-keys/client/components/ui/button.tsx"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;;;;;;;;;;;AAKA,IAAM,iBAkBF,IACF,8lBACA;EACE,UAAU;IACR,SAAS;MACP,SAAS;MACT,SACE;MACF,WACE;MACF,OACE;MACF,aACE;MACF,MAAM;;IAER,MAAM;MACJ,SACE;MACF,IAAI;MACJ,IAAI;MACJ,IAAI;MACJ,MAAM;MACN,WACE;MACF,WACE;MACF,WAAW;;;EAGf,iBAAiB;IACf,SAAS;IACT,MAAM;;CAET;AAGH,SAASA,QAAO,EACd,WACA,UAAU,WACV,OAAO,WACP,GAAG,MAAK,GAE2B;AACnC,aACE,mBAAAC,KAAC,QAAe,EAAA,aACJ,UACV,WAAW,GAAG,eAAe,EAAE,SAAS,MAAM,UAAS,CAAE,CAAC,GAAC,GACvD,MAAK,CAAA;AAGf;",
+  "names": ["Button", "_jsx"]
+}

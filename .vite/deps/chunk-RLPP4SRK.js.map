@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/shared/conversations.ts"],
+  "sourcesContent": [null],
+  "mappings": ";AA+BO,IAAM,yBAAyB;AAE/B,IAAM,sBAAsB;AAE5B,IAAM,mCAAmC;AAyCzC,IAAM,eAAe;AAkBrB,IAAM,sBAAsB;;EAEjC,OAAO;;EAEP,OAAO;;EAEP,YAAY;;EAEZ,aAAa;;EAEb,aAAa;;EAEb,WAAW;;AAqfN,IAAM,cAAc;EACzB,eAAe;EACf,cAAc;EACd,UAAU;EACV,OAAO;EACP,OAAO;EACP,QAAQ;EACR,QAAQ;EACR,UAAU;EACV,UAAU;EACV,cAAc;EACd,SAAS;EACT,aAAa;EACb,OAAO;EACP,WAAW;EACX,MAAM;EACN,QAAQ;EACR,aAAa;EACb,UAAU;EACV,aAAa;EACb,YAAY;EACZ,mBAAmB;;AAMf,SAAU,SAAS,OAAkB,IAAW;AACpD,QAAM,OAAe,YAAY,KAAK;AACtC,SAAO,OAAO,SACV,OACA,KAAK,QAAQ,eAAe,mBAAmB,EAAE,CAAC;AACxD;AAwPO,IAAM,sBAAsB;",
+  "names": []
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/client/components/ui/skeleton.tsx"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;;;;;AAEA,SAAS,SAAS,EAChB,WACA,GAAG,MAAK,GACoB;AAC5B,aACE,mBAAAA,KAAA,OAAA,EAAA,aACY,YACV,WAAW,GAAG,qCAAqC,SAAS,GAAC,GACzD,MAAK,CAAA;AAGf;",
+  "names": ["_jsx"]
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-client@4.0.0-beta.17_@noble+hashes@2.3.0_@nocobase+i18n@2.0.0-beta.3_hono_5451aafff9f22c3c9e3b9151dc6e4fd3/node_modules/@nocobase/app-client/src/route-containers.ts"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;AAAA,mBAA4D;AAkBrD,IAAM,0BACX,4BAA+C,IAAI;AAoB9C,IAAM,8BACX,4BAA4C,IAAI;AAgB3C,IAAM,gCACX,4BAA8C,IAAI;",
+  "names": []
+}

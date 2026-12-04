@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/client/tokens.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/client/settings/page-permissions.ts"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;AAQO,IAAM,2BACX,mBACE,2CAA2C;AAIxC,IAAM,6BACX,mBACE,oDAAoD;;;ACRlD,SAAU,oBACd,OACA,QAA4B;AAF9B;AAIE,QAAM,OACH,MAAM,WAAW,iBAAiB,OAAO,OAAO,QAAQ,MAAM,IAAI,IAC/D,OAAO,MAAM,IAAI,IACjB,aACJ,WAAM,eAAN,mBAAkB,YAClB,WAAM,eAAN,mBAAkB;AACpB,UAAO,2BAAK,UAAS,EAAE,KAAK,IAAI,MAAM,YAAW,IAAK;AACxD;AAwCM,SAAU,uBACd,SAA8B;AAE9B,QAAM,YAAY,oBAAI,IAAG;AACzB,QAAM,QAAQ,CACZ,OACA,aAAa,UACL;AACR,eAAW,SAAS,OAAO;AACzB,YAAM,WACJ,cACC,MAAM,WAAW,iBAChB,CAAC,YAAY,kBAAkB,EAAE,SAAS,MAAM,IAAI;AACxD,UACE,YACA,MAAM,mBACN,OAAO,MAAM,UAAU,UACvB;AACA,kBAAU,IACR,KAAK,UAAU,CAAC,MAAM,MAAM,SAAS,MAAM,MAAM,MAAM,SAAS,EAAE,CAAC,CAAC;MAExE;AACA,YAAM,MAAM,YAAY,CAAA,GAAI,QAAQ;IACtC;EACF;AACA,QAAM,QAAQ,MAAM;AAEpB,aAAW,YAAY,QAAQ,UAAU;AACvC,eAAW,UAAU,SAAS;AAAS,YAAM,CAAC,OAAO,KAAK,GAAG,IAAI;EACnE;AACA,SAAO;AACT;",
+  "names": []
+}

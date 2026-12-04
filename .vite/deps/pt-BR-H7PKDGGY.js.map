@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authz-sharing-rules@1.0.0-beta.24_881bbd58d5f987dd7bf386ffd30f44bf/node_modules/@nocobase/app-plugin-authz-sharing-rules/locales/pt-BR.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-authz-sharing-rules@1.0.0-beta.24_881bbd58d5f987dd7bf386ffd30f44bf/node_modules/@nocobase/app-plugin-authz-sharing-rules/client/locales/pt-BR.ts"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;AAEA,IAAM,OAA4B;EAChC,OAAO;IACL,YAAY;MACV,YAAY;MACZ,YAAY;MACZ,YAAY;;;;AAKlB,IAAA,gBAAe;;;ACPf,IAAMA,QAAoC;EACxC,GAAG;EACH,eAAe;;AAGjB,IAAAC,iBAAeD;",
+  "names": ["ptBR", "pt_BR_default"]
+}

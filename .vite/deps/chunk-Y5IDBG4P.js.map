@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/lib/runs.ts"],
+  "sourcesContent": [null],
+  "mappings": ";AASO,IAAM,kBAAqD;EAChE,QAAQ;EACR,YAAY;EACZ,SAAS;EACT,WAAW;EACX,QAAQ;EACR,WAAW;;",
+  "names": []
+}

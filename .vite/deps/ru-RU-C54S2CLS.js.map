@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authentication@2.0.0-beta.28_c5af9617861632aa0640e275ff6a2f43/node_modules/@nocobase/app-plugin-authentication/locales/ru-RU.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-authentication@2.0.0-beta.28_c5af9617861632aa0640e275ff6a2f43/node_modules/@nocobase/app-plugin-authentication/client/locales/ru-RU.ts"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;;;;;AAEA,IAAM,OAA4B;EAChC,OAAO;IACL,YAAY;MACV,QAAQ;MACR,iBAAiB;MACjB,oBAAoB;MACpB,QAAQ;MACR,SAAS;MACT,gBAAgB;MAChB,eAAe;MACf,eAAe;MACf,cAAc;MACd,cAAc;;;;AAKpB,IAAA,gBAAe;;;ACbf,IAAMA,QAAoC;EACxC,GAAG;EACH,QAAQ;IACN,SAAS;IACT,SACE;IACF,aAAa;IACb,2BAA2B;IAC3B,8BAA8B;IAC9B,kBAAkB;IAClB,eAAe;IACf,kBACE;IACF,oBAAoB;IACpB,mBAAmB;IACnB,2BAA2B;IAC3B,qBAAqB;IACrB,uCACE;IACF,oBAAoB;IACpB,yBACE;IACF,mBAAmB;IACnB,oBAAoB;IACpB,eAAe;IACf,eAAe;IACf,kBAAkB;IAClB,0BACE;IACF,0BACE;IACF,gBACE;IACF,+BAA+B,cAAK,OAAO;IAC3C,qBACE;;;EAGJ,UAAU,gBAAgB,cAAK,UAAU,OAAO;EAChD,OAAO,cAAK;EACZ,QAAQ,cAAK;EACb,KAAK,cAAK;EACV,SAAS,gBAAgB,cAAK,SAAS,OAAO;;AAGhD,IAAAC,iBAAeD;",
+  "names": ["ruRU", "ru_RU_default"]
+}

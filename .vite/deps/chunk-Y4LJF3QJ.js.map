@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/client/components/ui/label.tsx", "../../node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/client/components/ui/badge.tsx"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;AAIA,SAAS,MAAM,EACb,WACA,GAAG,MAAK,GACsB;AAC9B,aACE,mBAAAA,KAAA,SAAA,EAAA,aACY,SACV,WAAW,GACT,uNACA,SAAS,GACV,GACG,MAAK,CAAA;AAGf;;;ACbA,IAAM,gBAOF,IACF,8eACA;EACE,UAAU;IACR,SAAS;MACP,SAAS;MACT,WACE;MACF,aACE;MACF,SACE;MACF,OACE;MACF,MAAM;;;EAGV,iBAAiB;IACf,SAAS;;CAEZ;AAGH,SAAS,MAAM,EACb,WACA,UAAU,WACV,QACA,GAAG,MAAK,GAE0B;AAClC,SAAO,UAAU;IACf,gBAAgB;IAChB,OAAO,WACL;MACE,WAAW,GAAG,cAAc,EAAE,QAAO,CAAE,GAAG,SAAS;OAErD,KAAK;IAEP;IACA,OAAO;MACL,MAAM;MACN;;GAEH;AACH;",
+  "names": ["_jsx"]
+}

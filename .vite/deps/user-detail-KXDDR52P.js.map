@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-users@2.0.0-beta.26_4d732dfdb897aa589d8956dc9f56d980/node_modules/@nocobase/app-plugin-users/client/pages/users/user-detail.tsx"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;;;;;;;AAIc,SAAP,aAA2B;AAChC,QAAM,WAAW,YAAW;AAC5B,aACE,mBAAAA,KAAC,UAAQ,EAAC,IAAI,EAAE,UAAU,QAAQ,QAAQ,SAAS,OAAM,GAAI,SAAO,KAAA,CAAA;AAExE;",
+  "names": ["_jsx"]
+}

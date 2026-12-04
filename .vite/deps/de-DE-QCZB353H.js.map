@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authz-default-access@1.0.0-beta.25_881bbd58d5f987dd7bf386ffd30f44bf/node_modules/@nocobase/app-plugin-authz-default-access/locales/de-DE.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-authz-default-access@1.0.0-beta.25_881bbd58d5f987dd7bf386ffd30f44bf/node_modules/@nocobase/app-plugin-authz-default-access/client/locales/de-DE.ts"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;AAEA,IAAM,OAA4B;EAChC,OAAO;IACL,YAAY;MACV,YAAY;MACZ,YAAY;MACZ,YAAY;;;;AAKlB,IAAA,gBAAe;;;ACPf,IAAMA,QAAoC;EACxC,GAAG;EACH,eAAe;;AAGjB,IAAAC,iBAAeD;",
+  "names": ["deDE", "de_DE_default"]
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/mermaid@12.4.1/node_modules/mermaid/dist/chunks/mermaid.core/chunk-3BJB4PZV.mjs"],
+  "sourcesContent": ["import {\n  __name\n} from \"./chunk-Y2CYZVJY.mjs\";\n\n// src/diagrams/common/containment.ts\nvar wouldCreateContainmentCycle = /* @__PURE__ */ __name((childId, parentId, getParentId) => {\n  const visited = /* @__PURE__ */ new Set();\n  let currentId = parentId;\n  while (currentId !== void 0 && !visited.has(currentId)) {\n    if (currentId === childId) {\n      return true;\n    }\n    visited.add(currentId);\n    currentId = getParentId(currentId);\n  }\n  return false;\n}, \"wouldCreateContainmentCycle\");\n\nexport {\n  wouldCreateContainmentCycle\n};\n"],
+  "mappings": ";;;;;AAKA,IAAI,8BAA8C,OAAO,CAAC,SAAS,UAAU,gBAAgB;AAC3F,QAAM,UAA0B,oBAAI,IAAI;AACxC,MAAI,YAAY;AAChB,SAAO,cAAc,UAAU,CAAC,QAAQ,IAAI,SAAS,GAAG;AACtD,QAAI,cAAc,SAAS;AACzB,aAAO;AAAA,IACT;AACA,YAAQ,IAAI,SAAS;AACrB,gBAAY,YAAY,SAAS;AAAA,EACnC;AACA,SAAO;AACT,GAAG,6BAA6B;",
+  "names": []
+}

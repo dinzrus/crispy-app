@@ -1,0 +1,271 @@
+import "./chunk-SNAQBZPT.js";
+
+// node_modules/.pnpm/@nocobase+app-plugin-notification@2.0.0-beta.14_b065ce1ce42168ae2b8a1eca1e255649/node_modules/@nocobase/app-plugin-notification/dist/client/locales/zh-TW.js
+var zhTW = {
+  templates: {
+    title: "通知範本",
+    coverage: "系統會自動傳送的通知及其內容。由工作流程或自訂程式碼傳送的通知可能不在此列。此頁面僅供檢視。",
+    filters: "篩選範本",
+    search: "搜尋範本",
+    category: "分類",
+    channel: "管道",
+    all: "全部",
+    details: "範本詳情",
+    close: "關閉",
+    providedBy: "由{{name}}提供",
+    trigger: "什麼時候傳送",
+    recipients: "傳送給誰",
+    businessRule: "傳送條件",
+    languagePolicy: "語言",
+    combined: "一則通知包含所有語言（{{languages}}），每位收件人收到的內容都相同。",
+    singleLocale: "僅以{{language}}傳送。",
+    status: "傳送管道",
+    statusHelp: "只顯示管道是否已設定，不會測試連線，也不代表通知一定能送達。",
+    configured: "已設定",
+    unconfigured: "未設定",
+    enabled: "已開啟",
+    disabled: "已關閉",
+    variables: "變數",
+    variablesHelp: "傳送通知時，這些預留位置會替換成實際內容。",
+    language: "語言",
+    synthetic: "使用虛構的範例資料，預覽不會傳送通知。",
+    definition: "含變數的範本",
+    preview: "預覽",
+    html: "HTML 版本（以程式碼顯示）",
+    technical: "技術資訊",
+    templateId: "範本 ID",
+    package: "外掛套件",
+    channelNames: "管道名稱",
+    channelTypes: {
+      inApp: "站內訊息",
+      email: "電子郵件"
+    },
+    loading: "載入中…",
+    failed: "無法載入範本。",
+    forbidden: "你沒有檢視通知範本的權限。",
+    notFound: "此範本已不存在。",
+    retry: "重試",
+    empty: "還沒有通知範本。",
+    noResults: "沒有符合篩選條件的範本。"
+  },
+  logs: {
+    deliveryOperations: "送貨業務",
+    recipeDescription: "追蹤每個通道切換和每個提供者嘗試。",
+    redacted: "訊息正文、收件人和租賃代幣已被編輯。",
+    providerAttempts: "提供者嘗試",
+    eyebrow: "通知",
+    title: "通知日誌",
+    description: "追蹤通知傳遞和每個提供者的嘗試。訊息正文、收件人和租賃令牌均經過編輯。",
+    refreshing: "清爽…",
+    refresh: "重新整理",
+    deliveriesShown: "顯示的交付量",
+    needAttention: "需要注意",
+    unavailable: "日誌不可用",
+    recent: "最近通知",
+    loading: "正在載入交付歷史記錄...",
+    emptyTitle: "尚未出貨",
+    emptyDescription: "通知發出後，此處會顯示送貨記錄。",
+    expand: "展開通知",
+    collapse: "折疊通知",
+    noDeliveries: "沒有交付記錄。",
+    noAttempts: "沒有嘗試記錄。",
+    columns: {
+      source: "來源",
+      notificationId: "通知 ID",
+      status: "狀態",
+      deliveries: "交付",
+      created: "已建立",
+      channel: "頻道",
+      provider: "提供者",
+      attempts: "嘗試",
+      updated: "已更新"
+    }
+  },
+  status: {
+    pending: "待定",
+    processing: "加工",
+    completed: "已完成",
+    partial: "部分",
+    failed: "失敗",
+    unknown: "未知",
+    preparing: "準備中",
+    submitting: "提交",
+    retrying: "重試",
+    accepted: "已接受"
+  },
+  errors: {
+    requestFailed: "通知請求失敗。",
+    inAppRecipientNotFound: "應用程式內通知收件人不存在。"
+  },
+  common: {
+    close: "關閉",
+    cancel: "取消"
+  },
+  nav: {
+    notifications: "通知",
+    notificationsDescription: "管道、通知類型和傳送記錄。",
+    preferencesDescription: "選擇每類通知的接收方式。"
+  },
+  authorization: {
+    section: "訊息",
+    title: "通知",
+    read: "檢視",
+    manage: "管理"
+  },
+  settings: {
+    title: "通知",
+    description: "通知使用的管道、系統傳送的通知類型以及每一次投遞。管道在 config.yml 中設定；本頁除測試傳送和重試外唯讀。",
+    tabs: {
+      channels: "管道",
+      kinds: "通知類型",
+      deliveries: "傳送記錄"
+    },
+    loading: "載入中…",
+    retryLoad: "重試",
+    errors: {
+      forbidden: "你沒有檢視通知設定的權限。",
+      notFound: "此項目已不存在。",
+      failed: "載入失敗，請檢查網路後重試。"
+    }
+  },
+  channels: {
+    configuration: "Configuration",
+    builtin: "Built in · no setup required",
+    guideTitle: "Add or change a channel",
+    promptTitle: "Development agent prompt",
+    copyPrompt: "Copy prompt",
+    copied: "Prompt copied.",
+    manualCopy: "Select the prompt and copy it manually.",
+    agentPrompt: "Configure {{type}} in this NocoBase application. Check the installed notification plugins and use the application configuration mechanism for {{fields}}. Map secrets explicitly from the deployment environment. Keep credentials out of version control. Explain which files and environment variables change, how to restart, and who will receive the channel test.",
+    retryPrompt: "Review notification.retry in config.yml. Set maxAttempts (including the initial attempt) and intervalMs to the requested values. Explain the resulting number of retries and how to apply the configuration.",
+    failureSummary: "Failed deliveries in the last 24 hours: {{count}}.",
+    guideTypes: {
+      email: "Email",
+      "feishu-webhook": "Feishu group",
+      "dingtalk-webhook": "DingTalk group",
+      "web-push": "Browser push",
+      sms: "簡訊",
+      retry: "Retry policy"
+    },
+    title: "管道",
+    failing: "{{channel}} 近 24 小時失敗 {{count}} 次。",
+    showFailures: "檢視失敗記錄",
+    empty: "還沒有設定管道。請在 config.yml 的 notification.channels 中新增。",
+    columns: {
+      name: "管道",
+      type: "類型與設定",
+      contributor: "提供方",
+      last24h: "近 24 小時"
+    },
+    reachesUsers: "可傳給使用者",
+    groupOnly: "僅傳往群組或固定位址",
+    disabled: "已停用",
+    failedCount: "失敗 {{count}}",
+    acceptedCount: "已受理 {{count}}",
+    test: "測試",
+    fromConfig: "來自 config.yml",
+    fromDefault: "預設值",
+    delivery: {
+      title: "投遞",
+      retry: "重試",
+      noRetry: "失敗後不自動重試",
+      retryValue: "最多 {{count}} 次，間隔 {{seconds}} 秒",
+      retryHint: "在 config.yml 的 notification.retry 中設定。",
+      jobs: "背景工作",
+      jobsHint: "投遞以背景工作執行，使用此設定。"
+    },
+    howTo: "如何新增管道",
+    howToHint: "在 config.yml 的 notification.channels 下新增管道並重新啟動應用。管道類型由已安裝的外掛提供；密鑰請放在環境變數中。",
+    testTitle: "測試 {{channel}}",
+    testToYou: "只給你自己傳一則測試通知（你的帳號或裝置），並寫入傳送記錄。",
+    testToGroup: "向此管道設定的群組或位址傳一則測試訊息，並寫入傳送記錄。",
+    testSend: "傳送測試",
+    testSent: "測試記錄 {{id}}",
+    testFailed: "測試傳送失敗。"
+  },
+  kinds: {
+    policies: {
+      required: "必發",
+      on: "預設開",
+      off: "預設關"
+    },
+    adjustable: "使用者可調整：{{channels}}",
+    notAdjustable: "使用者不能調整",
+    sentDirectly: "直接發往設定的管道",
+    sentLast7Days: "近 7 天傳送 {{count}}",
+    policyTitle: "管道策略",
+    personCanChange: "使用者可調整"
+  },
+  channelTypes: {
+    "in-app": "站內信",
+    email: "郵件",
+    "web-push": "瀏覽器推播",
+    sms: "簡訊",
+    im: "群組聊天"
+  },
+  deliveries: {
+    filters: "篩選傳送記錄",
+    outcome: "結果",
+    all: "全部",
+    outcomes: {
+      failed: "失敗",
+      retrying: "重試中",
+      unknown: "結果未知",
+      pending: "等待中",
+      accepted: "已受理"
+    },
+    channel: "管道",
+    kind: "通知類型",
+    time: "時間",
+    ranges: {
+      "24h": "近 24 小時",
+      "7d": "近 7 天",
+      "30d": "近 30 天",
+      all: "全部時間"
+    },
+    search: "收件人或來源編號",
+    columns: {
+      time: "時間",
+      notification: "通知",
+      channel: "管道",
+      recipient: "收件人",
+      result: "結果",
+      attempts: "嘗試次數"
+    },
+    directSend: "直接傳送",
+    loadMore: "載入更多",
+    empty: "沒有符合篩選條件的傳送記錄。",
+    details: "投遞詳情",
+    source: "來源",
+    idempotencyKey: "冪等鍵",
+    nextRun: "下次嘗試",
+    lastError: "最近錯誤",
+    unknownHint: "服務商沒有確認結果，訊息可能已經送達；重試可能導致重複傳送。",
+    attempts: "嘗試",
+    attempt: "第 {{sequence}} 次嘗試",
+    noAttempts: "還沒有嘗試。",
+    audits: "重試稽核",
+    retry: "重試",
+    retryHint: "只有失敗的投遞可以重試。",
+    retryTitle: "重試投遞",
+    retryDescription: "透過 {{channel}} 重新傳送這次投遞，原因會記入重試稽核。",
+    reason: "原因",
+    retryFailed: "重試失敗。"
+  },
+  preferences: {
+    title: "通知",
+    description: "選擇每類通知在哪裡接收。變更會自動儲存。",
+    notification: "通知",
+    required: "必發",
+    requiredHint: "必收管道由通知策略指定。",
+    emailHint: "郵件發到你的帳號信箱。",
+    pushHint: "瀏覽器推播發到你在下方開啟的裝置。",
+    empty: "暫時沒有可以設定的通知。",
+    saveFailed: "儲存失敗。"
+  }
+};
+var zh_TW_default = zhTW;
+export {
+  zh_TW_default as default
+};
+//# sourceMappingURL=zh-TW-AH4PLXOG.js.map

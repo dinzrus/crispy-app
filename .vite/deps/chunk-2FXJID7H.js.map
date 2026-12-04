@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/shared/agents.ts"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;AAoCO,IAAM,4BAAoC,KAAK,KAAK,KAAK;AAgBzD,IAAM,qBAAqD,MAAK;AACrE,QAAM,QAAQ,IAAI,IAAI,OAAO,OAAO,YAAY,EAAE,KAAI,CAAE;AACxD,QAAM,UAAU;IACd;IACA;IACA;IACA;IACA;IACA;IACA;IACA;;AAEF,QAAM,MAAM;IACV,GAAG,QAAQ,OAAO,CAAC,WAAW,MAAM,IAAI,MAAM,CAAC;IAC/C,GAAG,CAAC,GAAG,KAAK,EAAE,OAAO,CAAC,WAAW,CAAC,QAAQ,SAAS,MAAM,CAAC;;AAE5D,SAAO;AACT,GAAE;AA+WK,IAAM,sBAAkC;EAC7C,gBAAgB;EAChB,iBAAiB;IACf;IACA;;EAEF,gBAAgB;IACd;IACA;IACA;IACA;IACA;;EAEF,eAAe,KAAK;;",
+  "names": []
+}

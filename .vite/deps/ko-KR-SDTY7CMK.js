@@ -1,0 +1,263 @@
+import "./chunk-SNAQBZPT.js";
+
+// node_modules/.pnpm/@nocobase+app-plugin-users@2.0.0-beta.26_4d732dfdb897aa589d8956dc9f56d980/node_modules/@nocobase/app-plugin-users/dist/locales/ko-KR.js
+var koKR = {
+  audit: {
+    operations: {
+      inviteUsers: "이메일로 사용자 초대",
+      resendInvitation: "초대 다시 보내기",
+      createUser: "사용자 만들기",
+      updateUser: "사용자 수정",
+      deleteUser: "사용자 삭제",
+      disableUser: "사용자 비활성화",
+      enableUser: "사용자 활성화",
+      replaceUserRoles: "역할 범위에서 사용자의 역할 바꾸기",
+      resetUserPassword: "사용자 비밀번호 재설정",
+      revokeUserSessions: "사용자의 모든 세션에서 로그아웃"
+    }
+  }
+};
+var ko_KR_default = koKR;
+
+// node_modules/.pnpm/@nocobase+app-plugin-users@2.0.0-beta.26_4d732dfdb897aa589d8956dc9f56d980/node_modules/@nocobase/app-plugin-users/dist/client/locales/ko-KR.js
+var koKR2 = {
+  ...ko_KR_default,
+  // The shared list, form and overlay components (`components/`).
+  actions: {
+    close: "닫기"
+  },
+  dataTable: {
+    filters: "필터",
+    filtersApplied: "필터 · {{count}}",
+    firstPage: "첫 페이지로 이동",
+    hideColumn: "숨기기",
+    lastPage: "마지막 페이지로 이동",
+    nextPage: "다음 페이지로 이동",
+    pageOf: "{{page}} / {{pageCount}} 페이지",
+    previousPage: "이전 페이지로 이동",
+    rowsPerPage: "페이지당 행 수",
+    selectPage: "이 페이지 모두 선택",
+    selectedCount: "{{total}}개 행 중 {{selected}}개 선택됨.",
+    sort: "정렬",
+    sortAscending: "오름차순",
+    sortBy: "정렬 기준",
+    sortDescending: "내림차순",
+    toggleColumns: "열 표시 전환",
+    view: "보기"
+  },
+  formFeedback: {
+    denied: "현재 권한으로는 이 양식을 제출할 수 없습니다. 입력한 내용은 유지됩니다.",
+    failed: "저장할 수 없습니다. 입력한 내용은 유지됩니다. 다시 시도하세요.",
+    field: "이 값이 거부되었습니다. 확인한 후 다시 시도하세요.",
+    invalid: "강조 표시된 필드를 확인한 후 다시 시도하세요.",
+    network: "연결할 수 없습니다. 연결을 확인한 후 다시 시도하세요. 입력한 내용은 유지됩니다."
+  },
+  listFeedback: {
+    clear: "필터 지우기",
+    loading: "로딩 중",
+    refreshFailed: "새로 고침 실패, 이전 데이터를 표시합니다",
+    retry: "다시 시도",
+    retrying: "다시 시도 중…",
+    signIn: "로그인",
+    empty: "아직 데이터가 없습니다",
+    noResults: "결과 없음",
+    forbidden: "접근 거부됨",
+    unauthenticated: "세션이 만료되었습니다",
+    failed: "목록을 불러올 수 없습니다"
+  },
+  pendingFeedback: {
+    longWait: "평소보다 오래 걸리고 있습니다. 계속 기다리셔도 됩니다.",
+    working: "처리 중…"
+  },
+  routeOverlay: {
+    close: "닫기"
+  },
+  status: {
+    loading: "로딩 중",
+    refreshing: "새로 고치는 중"
+  },
+  management: {
+    actions: "작업",
+    actionsFor: "{{name}} 작업",
+    all: "모든 상태",
+    allRoles: "모든 역할",
+    assignedRoles: "할당된 역할",
+    backToSource: "이전 페이지로 돌아가기",
+    cancel: "취소",
+    clear: "필터 지우기",
+    confirm: "확인",
+    conflict: "요청이 현재 데이터와 충돌합니다. 최신 기록을 확인한 후 다시 시도하세요.",
+    create: "만들기",
+    created: '사용자 "{{name}}"을(를) 만들었습니다',
+    denied: "접근 권한이 없습니다. 관리자에게 문의하세요.",
+    disable: "비활성화",
+    disableHint: "이 사용자는 로그인할 수 없으며 기존 세션이 종료됩니다.",
+    disableTitle: '사용자 "{{name}}"을(를) 비활성화할까요?',
+    disabled: "비활성",
+    discardHint: "저장하지 않은 변경 사항이 사라집니다.",
+    discardTitle: "변경 사항을 취소할까요?",
+    editUser: "사용자 편집",
+    email: "이메일",
+    enable: "활성화",
+    enableHint: "이 사용자는 다시 로그인할 수 있습니다.",
+    enableTitle: '사용자 "{{name}}"을(를) 활성화할까요?',
+    enabled: "활성",
+    failed: "요청을 완료할 수 없습니다. 다시 시도하세요.",
+    identityConflict: "이 이메일 또는 사용자 이름은 이미 사용 중입니다.",
+    invalidEmail: "올바른 이메일 주소를 입력하세요",
+    invalidRequest: "일부 값이 올바르지 않습니다. 입력 내용이나 필터를 확인한 후 다시 시도하세요.",
+    listChanged: "목록이 변경되었습니다. 다시 시도하세요.",
+    loading: "로딩 중",
+    missing: "이 기록이 없거나 삭제되었습니다.",
+    name: "이름",
+    newUser: "새 사용자",
+    noAssignedRoles: "할당된 역할 없음",
+    noRoleAccess: "이 사용자는 계속 로그인하여 계정 기본 기능을 사용할 수 있습니다. 역할로 부여된 업무 접근 권한은 없습니다.",
+    noRolesFound: "일치하는 역할이 없습니다.",
+    password: "초기 비밀번호",
+    passwordPolicy: "비밀번호가 현재 비밀번호 정책을 충족하지 않습니다.",
+    required: "이 필드를 입력하세요",
+    retry: "다시 시도",
+    revokeHint: "이 사용자는 다시 로그인해야 합니다.",
+    revokeRoleHint: "나열된 역할로 부여된 접근 권한이 제거됩니다.",
+    revokeRoleTitle: '"{{name}}"의 역할을 취소할까요?',
+    revokeSessions: "세션 취소",
+    revokeTitle: '"{{name}}"의 세션을 취소할까요?',
+    roleFilter: "역할로 필터링",
+    roleFilterIncomplete: "역할 범위와 역할을 모두 선택하거나 필터를 지우세요.",
+    save: "저장",
+    saved: '"{{name}}"을(를) 저장했습니다',
+    saving: "저장 중…",
+    searchRoles: "역할 검색",
+    selectRoles: "역할 선택",
+    sessionEnded: "세션이 종료되었습니다. 다시 로그인하세요.",
+    signInAgain: "다시 로그인",
+    status: "상태",
+    total_one: "사용자 {{count}}명",
+    total_other: "사용자 {{count}}명",
+    userActionSaved: {
+      disable: '사용자 "{{name}}"을(를) 비활성화했습니다',
+      enable: '사용자 "{{name}}"을(를) 활성화했습니다',
+      revokeSessions: '"{{name}}"의 활성 세션을 취소했습니다'
+    },
+    userSearch: "이름, 사용자 이름 또는 이메일 검색",
+    username: "사용자 이름",
+    users: "사용자 관리",
+    usersDescription: "계정, 접근 권한 및 활성 세션을 관리합니다."
+  },
+  humanOnly: {
+    manageAccounts: "계정 관리는 사람만 할 수 있으며 API 키에는 부여할 수 없습니다."
+  },
+  page: {
+    roles: "역할",
+    loading: "로드 중"
+  },
+  notificationTemplates: {
+    invitation: {
+      contributor: "사용자",
+      category: "계정",
+      name: "사용자 초대",
+      trigger: "관리자가 이메일을 선택하여 사람을 초대하거나 초대를 다시 보낼 때.",
+      recipients: "초대받은 사람. 해당 사람에게 입력된 이메일 주소로 보냅니다.",
+      businessRule: "이메일을 선택하여 초대를 만들거나 다시 보낼 때마다 발송됩니다. 따로 끌 수 있는 스위치는 없습니다.",
+      languagePolicy: "초대할 때 정한 한 가지 언어로 작성됩니다. 기본값은 초대한 사람의 화면 언어이며 다른 언어를 고를 수 있습니다. 다시 보내도 같은 언어를 사용합니다. 해당 언어의 이메일 문구가 없으면 애플리케이션 기본 언어와 영어로 보냅니다.",
+      channel: "초대 이메일 발신 설정",
+      variables: {
+        app: "애플리케이션 이름",
+        inviter: "초대를 보낸 사람의 이름",
+        items: "초대로 부여되는 역할 또는 접근 권한",
+        date: "초대 만료 시각(이메일 언어, UTC 기준)",
+        url: "초대를 수락하는 링크. 미리 보기에서는 가상의 링크를 사용합니다"
+      }
+    }
+  },
+  // The user scope picker (`user-scopes/`).
+  userScopes: {
+    types: {
+      users: "특정 사용자",
+      role: "역할별 사용자"
+    },
+    conditions: "조건",
+    conditionLabel: "조건 {{position}}: {{title}}",
+    empty: "아직 조건이 없습니다. 조건을 추가해 포함할 사람을 고르세요.",
+    addCondition: "조건 추가",
+    or: "또는",
+    anyCondition: "조건 중 하나라도 일치하는 사용자가 포함되며, 중복된 사용자는 한 번만 계산됩니다.",
+    moveUp: "{{label}} 위로 이동",
+    moveDown: "{{label}} 아래로 이동",
+    remove: "{{label}} 삭제",
+    unknownType: "이 애플리케이션에서는 조건 유형 “{{type}}”을(를) 사용할 수 없습니다. 삭제하거나 이를 제공하는 플러그인을 설치하세요.",
+    preview: "사용자 미리 보기",
+    previewing: "미리 보는 중…",
+    previewResult: "미리 보기 결과",
+    previewRefused: "해석할 수 없는 조건이 있습니다. 표시된 조건을 수정한 뒤 다시 미리 보세요.",
+    resolvedCount_one: "사용자 {{count}}명",
+    resolvedCount_other: "사용자 {{count}}명",
+    andMore_one: "외 {{count}}명",
+    andMore_other: "외 {{count}}명",
+    searchUsers: "이름으로 사용자 검색",
+    searchUsersFor: "{{label}}의 사용자 검색",
+    unavailableUser: "사용할 수 없는 사용자",
+    loading: "불러오는 중…",
+    searching: "검색 중…",
+    loadMore: "더 불러오기 ({{shown}} / {{total}})",
+    noUsersFound: "사용자를 찾을 수 없습니다",
+    loadUsersFailed: "사용자를 불러오지 못했습니다.",
+    searchRoles: "역할 검색",
+    searchRolesFor: "{{label}}의 역할 검색",
+    roleScopeFor: "{{label}}의 역할 유형",
+    multipleRoles: "여러 역할",
+    noRolesFound: "역할을 찾을 수 없습니다",
+    loadRolesFailed: "역할을 불러오지 못했습니다.",
+    missingRole: "삭제된 역할: {{role}}",
+    missingRoleScope: "역할 유형 “{{scope}}”이(가) 더 이상 없습니다.",
+    invalidCondition: "이 조건에 저장된 설정이 올바르지 않습니다. 초기화하거나 삭제하세요.",
+    resetCondition: "조건 초기화",
+    errors: {
+      incomplete: "이 조건을 완성하거나 삭제하세요.",
+      typeNotFound: "서버에 이 조건 유형이 없습니다.",
+      subjectRequired: "이 조건은 작업을 시작하는 사람에 따라 달라지며, 미리 볼 대상자가 없습니다.",
+      referenceNotFound: "이 조건이 참조하는 항목(예: 삭제된 역할)이 더 이상 없습니다. 수정하거나 삭제하세요.",
+      invalidParams: "이 조건이 불완전하거나 올바르지 않습니다.",
+      previewFailed: "사용자를 미리 볼 수 없습니다. 다시 시도하세요."
+    }
+  },
+  accept: {
+    title: "초대 수락",
+    language: "언어",
+    description: "{{inviter}} 님이 초대했습니다.",
+    summary: "다음에도 참여하게 됩니다: {{items}}",
+    loading: "초대를 불러오는 중…",
+    email: "이메일",
+    name: "이름",
+    username: "사용자 이름(선택)",
+    usernameHint: "이 사용자 이름으로 로그인할 수 있습니다.",
+    password: "비밀번호",
+    nameRequired: "이름을 입력하세요.",
+    passwordTooShort: "비밀번호는 {{min}}자 이상이어야 합니다.",
+    submit: "계정 만들고 참여",
+    join: "초대 수락",
+    submitting: "참여하는 중…",
+    signedIn: "{{name}}(으)로 로그인되어 있습니다. 새 계정으로 이 초대를 수락하려면 로그아웃하세요.",
+    signOut: "로그아웃",
+    signOutFailed: "로그아웃할 수 없습니다.",
+    existingAccount: "이 주소로 이미 계정이 있습니다. 계속하려면 해당 계정으로 로그인하세요.",
+    alreadyHaveAccount: "이미 계정이 있으신가요? 로그인",
+    goToLogin: "로그인으로 이동",
+    errors: {
+      notFound: "유효하지 않은 초대 링크입니다.",
+      expired: "초대가 만료되었습니다. 새 초대를 요청하세요.",
+      accepted: "이미 수락된 초대입니다.",
+      revoked: "취소된 초대입니다.",
+      password: "비밀번호가 요구 사항을 충족하지 않습니다.",
+      usernameConflict: "이 이름은 이미 사용자 이름 또는 이메일로 사용 중입니다. 다른 이름을 선택하세요.",
+      accountConflict: "이 주소로는 계정을 만들 수 없습니다.",
+      failed: "문제가 발생했습니다. 다시 시도하세요."
+    }
+  }
+};
+var ko_KR_default2 = koKR2;
+export {
+  ko_KR_default2 as default
+};
+//# sourceMappingURL=ko-KR-SDTY7CMK.js.map

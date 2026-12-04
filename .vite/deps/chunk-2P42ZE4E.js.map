@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-authentication@2.0.0-beta.28_c5af9617861632aa0640e275ff6a2f43/node_modules/@nocobase/app-plugin-authentication/client/tokens.ts"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;AAIO,IAAM,4BACX,mBAA4B,iCAAiC;AAQxD,IAAM,oCACX,mBACE,0CAA0C;",
+  "names": []
+}

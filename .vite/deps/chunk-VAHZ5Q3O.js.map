@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/mount.ts"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;AAMA,mBAAwD;AASjD,IAAM,iBAA8B;EACzC,WAAW,CAAC,QAAQ,WAAW,mBAAmB,GAAG,CAAC;;AAIlD,SAAU,cAAc,YAAkB;AAC9C,SAAO;IACL,cAAc;IACd,WAAW,MAAM;;AAErB;AAEO,IAAM,yBACX,4BAA2B,cAAc;AAErC,SAAU,iBAAc;AAC5B,aAAO,yBAAW,kBAAkB;AACtC;",
+  "names": []
+}

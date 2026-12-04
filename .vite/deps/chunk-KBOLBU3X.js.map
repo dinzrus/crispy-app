@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@better-auth+core@1.7.21_@better-auth+utils@0.5.1_@better-fetch+fetch@1.3.3_@openteleme_1d6bc645f0bda75c82fa8d63d1c1f1ff/node_modules/@better-auth/core/dist/utils/error-codes.mjs"],
+  "sourcesContent": ["//#region src/utils/error-codes.ts\nfunction defineErrorCodes(codes) {\n\treturn Object.fromEntries(Object.entries(codes).map(([key, value]) => [key, {\n\t\tcode: key,\n\t\tmessage: value,\n\t\ttoString: () => key\n\t}]));\n}\n//#endregion\nexport { defineErrorCodes };\n"],
+  "mappings": ";AACA,SAAS,iBAAiB,OAAO;AAChC,SAAO,OAAO,YAAY,OAAO,QAAQ,KAAK,EAAE,IAAI,CAAC,CAAC,KAAK,KAAK,MAAM,CAAC,KAAK;AAAA,IAC3E,MAAM;AAAA,IACN,SAAS;AAAA,IACT,UAAU,MAAM;AAAA,EACjB,CAAC,CAAC,CAAC;AACJ;",
+  "names": []
+}

@@ -1,0 +1,263 @@
+import "./chunk-SNAQBZPT.js";
+
+// node_modules/.pnpm/@nocobase+app-plugin-users@2.0.0-beta.26_4d732dfdb897aa589d8956dc9f56d980/node_modules/@nocobase/app-plugin-users/dist/locales/zh-CN.js
+var zhCN = {
+  audit: {
+    operations: {
+      inviteUsers: "通过邮件邀请用户",
+      resendInvitation: "重新发送邀请",
+      createUser: "创建用户",
+      updateUser: "修改用户",
+      deleteUser: "删除用户",
+      disableUser: "停用用户",
+      enableUser: "启用用户",
+      replaceUserRoles: "替换用户在角色作用域内的角色",
+      resetUserPassword: "重置用户密码",
+      revokeUserSessions: "注销用户的所有会话"
+    }
+  }
+};
+var zh_CN_default = zhCN;
+
+// node_modules/.pnpm/@nocobase+app-plugin-users@2.0.0-beta.26_4d732dfdb897aa589d8956dc9f56d980/node_modules/@nocobase/app-plugin-users/dist/client/locales/zh-CN.js
+var zhCN2 = {
+  ...zh_CN_default,
+  // The shared list, form and overlay components (`components/`).
+  actions: {
+    close: "关闭"
+  },
+  dataTable: {
+    filters: "筛选",
+    filtersApplied: "筛选 · {{count}}",
+    firstPage: "第一页",
+    hideColumn: "隐藏",
+    lastPage: "最后一页",
+    nextPage: "下一页",
+    pageOf: "第 {{page}} 页，共 {{pageCount}} 页",
+    previousPage: "上一页",
+    rowsPerPage: "每页行数",
+    selectPage: "全选本页",
+    selectedCount: "已选择 {{selected}} / {{total}} 行。",
+    sort: "排序",
+    sortAscending: "升序",
+    sortBy: "排序方式",
+    sortDescending: "降序",
+    toggleColumns: "显示列",
+    view: "视图"
+  },
+  formFeedback: {
+    denied: "当前权限无法提交此表单。已保留您的输入。",
+    failed: "保存失败，已保留您的输入，请重试。",
+    field: "此字段的值未通过校验，请检查并修改后重试。",
+    invalid: "请检查标记的字段后重试。",
+    network: "无法连接，请检查网络后重试。已保留您的输入。"
+  },
+  listFeedback: {
+    clear: "清空筛选",
+    loading: "加载中",
+    refreshFailed: "刷新失败，仍显示旧数据",
+    retry: "重试",
+    retrying: "正在重试…",
+    signIn: "登录",
+    empty: "暂无数据",
+    noResults: "无结果",
+    forbidden: "无权访问",
+    unauthenticated: "会话已过期",
+    failed: "列表加载失败"
+  },
+  pendingFeedback: {
+    longWait: "耗时比平常更长，您可以继续等待。",
+    working: "正在处理…"
+  },
+  routeOverlay: {
+    close: "关闭"
+  },
+  status: {
+    loading: "加载中",
+    refreshing: "正在刷新"
+  },
+  management: {
+    actions: "操作",
+    actionsFor: "{{name}} 的操作",
+    all: "全部状态",
+    allRoles: "全部角色",
+    assignedRoles: "已分配角色",
+    backToSource: "返回原页面",
+    cancel: "取消",
+    clear: "清除筛选",
+    confirm: "确认",
+    conflict: "此操作与当前数据冲突，请查看最新记录后再试。",
+    create: "创建",
+    created: "已创建用户“{{name}}”",
+    denied: "没有执行此操作的权限，请联系管理员。",
+    disable: "禁用",
+    disableHint: "该用户将无法登录，现有会话将失效。",
+    disableTitle: "禁用用户“{{name}}”？",
+    disabled: "停用",
+    discardHint: "未保存的更改将丢失。",
+    discardTitle: "放弃未保存的更改？",
+    editUser: "编辑用户",
+    email: "邮箱",
+    enable: "启用",
+    enableHint: "该用户可以重新登录。",
+    enableTitle: "启用用户“{{name}}”？",
+    enabled: "启用",
+    failed: "请求失败，请重试。",
+    identityConflict: "此邮箱或用户名已被使用。",
+    invalidEmail: "请输入有效邮箱",
+    invalidRequest: "部分内容无效，请检查填写内容或筛选条件后重试。",
+    listChanged: "列表已变化，请重试。",
+    loading: "加载中",
+    missing: "记录不存在或已被删除。",
+    name: "姓名",
+    newUser: "新建用户",
+    noAssignedRoles: "未分配角色",
+    noRoleAccess: "此用户仍可登录并使用账号基础功能，角色未授予业务访问。",
+    noRolesFound: "没有匹配的角色。",
+    password: "初始密码",
+    passwordPolicy: "密码不符合当前密码策略。",
+    required: "请填写此字段",
+    retry: "重试",
+    revokeHint: "该用户需要重新登录。",
+    revokeRoleHint: "将移除所列角色授予的访问权限。",
+    revokeRoleTitle: "撤销“{{name}}”的角色？",
+    revokeSessions: "撤销会话",
+    revokeTitle: "撤销用户“{{name}}”的会话？",
+    roleFilter: "按角色筛选",
+    roleFilterIncomplete: "请同时指定角色范围与角色，或清除筛选条件。",
+    save: "保存",
+    saved: "已保存“{{name}}”",
+    saving: "正在保存…",
+    searchRoles: "搜索角色",
+    selectRoles: "选择角色",
+    sessionEnded: "会话已结束，请重新登录。",
+    signInAgain: "重新登录",
+    status: "状态",
+    total_one: "共 {{count}} 位用户",
+    total_other: "共 {{count}} 位用户",
+    userActionSaved: {
+      disable: "已禁用用户“{{name}}”",
+      enable: "已启用用户“{{name}}”",
+      revokeSessions: "已撤销“{{name}}”的登录会话"
+    },
+    userSearch: "搜索姓名、用户名或邮箱",
+    username: "用户名",
+    users: "用户管理",
+    usersDescription: "管理用户账户、角色及登录会话。"
+  },
+  humanOnly: {
+    manageAccounts: "账号只能由人来管理，不能交给 API 密钥。"
+  },
+  page: {
+    roles: "角色",
+    loading: "加载中"
+  },
+  notificationTemplates: {
+    invitation: {
+      contributor: "用户",
+      category: "账号",
+      name: "用户邀请",
+      trigger: "管理员邀请成员或重新发送邀请，并选择通过邮件发送时。",
+      recipients: "被邀请的人，发送到为其填写的邮箱地址。",
+      businessRule: "每次创建或重新发送邀请并选择邮件时都会发送，没有单独的开关可以关闭。",
+      languagePolicy: "邮件只用一种语言，在邀请时确定：默认是邀请人的界面语言，也可以另选。重发沿用同一语言。如果该语言没有邮件文案，邮件改用应用默认语言和英文。",
+      channel: "邀请邮件发件设置",
+      variables: {
+        app: "应用名称",
+        inviter: "发出邀请的人的名字",
+        items: "邀请授予的角色或权限",
+        date: "邀请的过期时间，按邮件语言显示，时区为 UTC",
+        url: "接受邀请的链接；预览中使用虚构链接"
+      }
+    }
+  },
+  // The user scope picker (`user-scopes/`).
+  userScopes: {
+    types: {
+      users: "指定用户",
+      role: "按角色"
+    },
+    conditions: "条件",
+    conditionLabel: "条件 {{position}}：{{title}}",
+    empty: "还没有条件。添加一条条件来选择包含哪些人。",
+    addCondition: "添加条件",
+    or: "或",
+    anyCondition: "满足任一条件的用户都会入选，重复用户只计一次。",
+    moveUp: "上移{{label}}",
+    moveDown: "下移{{label}}",
+    remove: "删除{{label}}",
+    unknownType: "此应用中没有“{{type}}”这种条件类型。请删除它，或安装提供它的插件。",
+    preview: "预览用户",
+    previewing: "正在预览…",
+    previewResult: "预览结果",
+    previewRefused: "有一条条件无法解析。请修改标出的条件后重新预览。",
+    resolvedCount_one: "共 {{count}} 位用户",
+    resolvedCount_other: "共 {{count}} 位用户",
+    andMore_one: "等另外 {{count}} 位",
+    andMore_other: "等另外 {{count}} 位",
+    searchUsers: "按名称搜索用户",
+    searchUsersFor: "为{{label}}搜索用户",
+    unavailableUser: "不可用的用户",
+    loading: "加载中…",
+    searching: "正在搜索…",
+    loadMore: "加载更多（已显示 {{shown}} / {{total}}）",
+    noUsersFound: "没有找到用户",
+    loadUsersFailed: "无法加载用户。",
+    searchRoles: "搜索角色",
+    searchRolesFor: "为{{label}}搜索角色",
+    roleScopeFor: "{{label}}的角色类型",
+    multipleRoles: "多个角色",
+    noRolesFound: "没有找到角色",
+    loadRolesFailed: "无法加载角色。",
+    missingRole: "已删除的角色：{{role}}",
+    missingRoleScope: "角色类型“{{scope}}”已不存在。",
+    invalidCondition: "此条件保存的设置无效。请重置或删除它。",
+    resetCondition: "重置条件",
+    errors: {
+      incomplete: "请完成或删除此条件。",
+      typeNotFound: "服务端没有这种条件类型。",
+      subjectRequired: "此条件取决于发起人，当前没有可用于预览的人员。",
+      referenceNotFound: "此条件引用的内容已不存在，例如角色已被删除。请修改或删除此条件。",
+      invalidParams: "此条件不完整或无效。",
+      previewFailed: "无法预览用户，请重试。"
+    }
+  },
+  accept: {
+    title: "接受邀请",
+    language: "语言",
+    description: "{{inviter}} 邀请了你。",
+    summary: "你还将加入：{{items}}",
+    loading: "正在加载邀请…",
+    email: "邮箱",
+    name: "姓名",
+    username: "用户名（可选）",
+    usernameHint: "填写后可用此用户名登录。",
+    password: "密码",
+    nameRequired: "请填写姓名。",
+    passwordTooShort: "密码至少需要 {{min}} 个字符。",
+    submit: "创建账号并加入",
+    join: "接受邀请",
+    submitting: "正在加入…",
+    signedIn: "你当前以 {{name}} 登录。请先退出，再用新账号接受邀请。",
+    signOut: "退出登录",
+    signOutFailed: "退出登录失败。",
+    existingAccount: "这个邮箱已有账号，请用它登录后继续。",
+    alreadyHaveAccount: "已有账号？去登录",
+    goToLogin: "去登录",
+    errors: {
+      notFound: "邀请链接无效。",
+      expired: "邀请已过期，请联系邀请人重新发送。",
+      accepted: "这个邀请已被接受。",
+      revoked: "这个邀请已被撤销。",
+      password: "密码不符合要求。",
+      usernameConflict: "此用户名已被用作用户名或邮箱，请换一个。",
+      accountConflict: "无法用这个邮箱创建账号。",
+      failed: "出了点问题，请重试。"
+    }
+  }
+};
+var zh_CN_default2 = zhCN2;
+export {
+  zh_CN_default2 as default
+};
+//# sourceMappingURL=zh-CN-XPH23TOK.js.map

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-api-keys@1.0.0-beta.32_af3405c58378af817cd02dcfa16d9ccb/node_modules/@nocobase/app-plugin-api-keys/locales/de-DE.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-api-keys@1.0.0-beta.32_af3405c58378af817cd02dcfa16d9ccb/node_modules/@nocobase/app-plugin-api-keys/client/locales/de-DE.ts"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;;;;;AAEA,IAAM,OAA4B;EAChC,OAAO;IACL,YAAY;MACV,mBAAmB;MACnB,mBAAmB;MACnB,mBAAmB;MACnB,iBAAiB;MACjB,aAAa;MACb,iBAAiB;MACjB,iBAAiB;MACjB,6BACE;MACF,iBAAiB;MACjB,kBAAkB;MAClB,iBAAiB;MACjB,iBAAiB;;;;AAKvB,IAAA,gBAAe;;;ACff,IAAM,WAAwC;EAC5C,GAAG,aAAa,eAAM,OAAO;EAC7B,GAAG;;AAGL,IAAAA,iBAAe;",
+  "names": ["de_DE_default"]
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-api-keys@1.0.0-beta.32_af3405c58378af817cd02dcfa16d9ccb/node_modules/@nocobase/app-plugin-api-keys/client/components/scope-record-picker.tsx"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;;;;;;;;;;;AACA,mBAA+C;AASzC,SAAU,kBAAkB,OAA2B;AAC3D,QAAM,MAAM,cAAa;AACzB,QAAM,EAAE,UAAU,QAAQ,MAAK,IAAK;AACpC,QAAM,WAAO,0BACX,CAAC,QAA4B,SAC3B,IAAI,aAAa;IACf,UAAU,SAAS;IACnB;IACA;IACA;IACA,GAAI,SAAS,EAAE,OAAM,IAAK,CAAA;GAC3B,GACH,CAAC,KAAK,SAAS,IAAI,QAAQ,KAAK,CAAC;AAEnC,aACE,mBAAAA,KAAC,cAAY,EACX,UAAU,GAAG,SAAS,EAAE,IAAI,MAAM,IAAI,KAAK,IAC3C,OAAO,MAAM,OACb,UAAU,MAAM,UAChB,UAAU,OACV,MACA,UAAU,CAAC,SAAS,MAAM,SAAS,QAAQ,CAAA,CAAE,EAAC,CAAA;AAGpD;",
+  "names": ["_jsx"]
+}

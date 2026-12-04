@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-scheduler@1.0.0-beta.30_78e5b8d900bcc8c80abe24d0643fa592/node_modules/@nocobase/app-plugin-scheduler/client/routes.ts"],
+  "sourcesContent": [null],
+  "mappings": ";;;;;;;;;AAaO,IAAM,qBAAqB;AAE3B,IAAM,0BACX,2BAA2B;EACzB;IACE,MAAM;IACN,MAAM;IACN,QAAQ,2BAA2B;IACnC,MAAM;IACN,OAAO;MACL,UAAU,EAAE,MAAM,YAAY,IAAI,mBAAkB;MACpD,QAAQ;;IAEV,YAAY,EAAE,OAAO,iBAAiB,MAAM,cAAa;IACzD,YAAY,EAAE,OAAO,gBAAe;IACpC,iBAAiB,MAAM,OAAO,yBAA4B;;CAE7D;",
+  "names": []
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-mail@1.0.0-beta.33_da8b06b9014e2f3c56f4b1533c7b0f52/node_modules/@nocobase/app-plugin-mail/shared/paths.ts", "../../node_modules/.pnpm/@nocobase+app-plugin-mail@1.0.0-beta.33_da8b06b9014e2f3c56f4b1533c7b0f52/node_modules/@nocobase/app-plugin-mail/client/pages/mail-page.tsx"],
+  "sourcesContent": [null, null],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AACO,IAAM,0BAA0B;;;ACMvC,IAAM,yBAAyB;AAGjB,SAAP,WAAyB;AAC9B,QAAM,EAAE,OAAM,IAAK,qBAAoB,EAAG;AAC1C,QAAM,kBAAkB,OAAO,KAAK,SAAS,MAAM,OAAK;;AACtD,WAAO,MAAM,OAAO,0BAA0B,CAAC,GAAC,WAAM,aAAN,mBAAgB,KAAK;EACvE,CAAC;AACD,aACE,mBAAAA,KAAC,mBAAiB,EAChB,cAAc,kBAAkB,0BAA0B,OAAS,CAAA;AAGzE;",
+  "names": ["_jsx"]
+}

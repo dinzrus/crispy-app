@@ -1,0 +1,122 @@
+import {
+  components_en_US_default,
+  settings_en_US_default
+} from "./chunk-UMGVUJQZ.js";
+import "./chunk-SNAQBZPT.js";
+
+// node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/dist/locales/ko-KR.js
+var koKR = {
+  audit: {
+    operations: {
+      createPermissionSet: "권한 세트 만들기",
+      assignPermissionSet: "권한 세트 할당",
+      unassignPermissionSet: "권한 세트 할당 취소",
+      updatePermissionSet: "권한 세트 수정",
+      deletePermissionSet: "권한 세트 삭제"
+    }
+  },
+  sections: {
+    pages: "페이지 접근",
+    page: "페이지",
+    business: "업무 작업",
+    administration: "시스템 및 도구",
+    other: "기타"
+  },
+  options: {
+    defaultAndSharing: "기본 데이터 범위 사용",
+    actions: {
+      assign: "할당 관리",
+      configure: "설정",
+      read: "읽기",
+      create: "생성",
+      update: "수정",
+      delete: "삭제",
+      access: "접근"
+    },
+    settingsModules: {
+      authorization: "권한 부여"
+    },
+    pages: {
+      all: "모든 페이지",
+      allDescription: "나중에 추가되는 페이지를 포함해 모든 페이지에 접근을 허용합니다."
+    },
+    settings: {
+      "permission-sets": "권한 세트",
+      "authentication-settings": "로그인 및 인증"
+    },
+    subjectTypes: {
+      authenticated: "로그인한 모든 사용자",
+      authenticatedDescription: "유효한 로그인 세션이 있는 모든 사용자에게 적용됩니다.",
+      user: "사용자"
+    },
+    recordAccessPolicies: {
+      allRecords: "모든 레코드",
+      recordsIOwn: "내가 소유한 레코드",
+      recordsICreated: "내가 만든 레코드",
+      customFilter: "사용자 정의 필터",
+      customFilterHint: "사용자 정의 필터 조건으로 레코드를 선택합니다."
+    }
+  }
+};
+var ko_KR_default = koKR;
+
+// node_modules/.pnpm/@nocobase+app-plugin-authorization@1.0.0-beta.44_d66a30bf91df751ca9ad4a932c50c26f/node_modules/@nocobase/app-plugin-authorization/dist/client/locales/ko-KR.js
+var koKR2 = {
+  audit: ko_KR_default.audit,
+  // The Roles and permissions pages are not translated into this language yet and show in English.
+  ...components_en_US_default,
+  settings: settings_en_US_default,
+  permissionSets: {
+    builtIn: {
+      root: "시스템 관리자",
+      member: "구성원"
+    }
+  },
+  sections: {
+    pages: "페이지 접근",
+    page: "페이지",
+    business: "업무 작업",
+    administration: "시스템 및 도구",
+    other: "기타"
+  },
+  options: {
+    defaultAndSharing: "기본 데이터 범위 사용",
+    actions: {
+      assign: "할당 관리",
+      configure: "설정",
+      read: "읽기",
+      create: "생성",
+      update: "수정",
+      delete: "삭제",
+      access: "접근"
+    },
+    settingsModules: {
+      authorization: "권한 부여"
+    },
+    pages: {
+      all: "모든 페이지",
+      allDescription: "나중에 추가되는 페이지를 포함해 모든 페이지에 접근을 허용합니다."
+    },
+    settings: {
+      "permission-sets": "권한 세트",
+      "authentication-settings": "로그인 및 인증"
+    },
+    subjectTypes: {
+      authenticated: "로그인한 모든 사용자",
+      authenticatedDescription: "유효한 로그인 세션이 있는 모든 사용자에게 적용됩니다.",
+      user: "사용자"
+    },
+    recordAccessPolicies: {
+      allRecords: "모든 레코드",
+      recordsIOwn: "내가 소유한 레코드",
+      recordsICreated: "내가 만든 레코드",
+      customFilter: "사용자 정의 필터",
+      customFilterHint: "사용자 정의 필터 조건으로 레코드를 선택합니다."
+    }
+  }
+};
+var ko_KR_default2 = koKR2;
+export {
+  ko_KR_default2 as default
+};
+//# sourceMappingURL=ko-KR-4MJRMZQB.js.map

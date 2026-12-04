@@ -1,0 +1,99 @@
+import "./chunk-SNAQBZPT.js";
+
+// node_modules/.pnpm/@nocobase+app-plugin-notification-in-app@2.0.0-beta.11_38837f7365a0194ade8de303da6b6d77/node_modules/@nocobase/app-plugin-notification-in-app/dist/client/locales/zh-CN.js
+var zhCN = {
+  common: {
+    loading: "加载中"
+  },
+  inbox: {
+    actions: {
+      delete: "删除",
+      read: "标为已读",
+      unread: "标为未读"
+    },
+    actionsFor: "{{title}} 的操作",
+    allRead: "已全部标为已读。",
+    back: "返回列表",
+    cancel: "取消",
+    categories: "类别",
+    clearFilter: "清除筛选",
+    count: "×{{count}}",
+    deleted: "已删除。",
+    description: "发给你的通知和请求。",
+    empty: {
+      decision: "没有等你决定的事项",
+      info: "没有通知",
+      todo: "没有等你处理的事项",
+      unread: "没有未读的消息"
+    },
+    emptyAll: "这里空空如也",
+    emptyDescription: "发给你的通知和请求会出现在这里。",
+    filters: "站内信筛选",
+    forbidden: "你没有执行此操作的权限。",
+    keyMove: "移动",
+    keyOpen: "打开",
+    kinds: {
+      all: "全部类型",
+      decision: "决定",
+      info: "更早",
+      label: "类型",
+      today: "今天"
+    },
+    detailsUnavailable: "部分站内信详情加载失败。",
+    loadFailed: "无法加载收件箱",
+    loadFailedDescription: "请检查网络后重试。",
+    loadMore: "加载更多",
+    loading: "加载中",
+    noMatchDescription: "清除筛选，查看所有类型。",
+    nothingSelected: "选择一条查看",
+    notification: "通知",
+    open: "打开",
+    outcomes: {
+      approved: "已批准",
+      rejected: "已驳回",
+      withdrawn: "已撤回"
+    },
+    pendingDecisions: "{{count}} 项待处理",
+    readAll: "全部标为已读",
+    request: {
+      approve: "批准",
+      commentFor: "{{action}}：{{title}}",
+      commentPlaceholder: "写点什么…",
+      newLine: "换行",
+      quickSend: "发送",
+      reject: "驳回"
+    },
+    requestFailed: "请求失败，请重试。",
+    resolved: "已处理",
+    retry: "重试",
+    tabs: {
+      decision: "待处理",
+      info: "更早",
+      today: "今天"
+    },
+    title: "站内信",
+    unread: "未读",
+    unreadCount: "{{count}} 条未读",
+    views: {
+      all: "全部",
+      todo: "待处理",
+      unread: "未读"
+    }
+  },
+  inboxButton: {
+    empty: "还没有消息",
+    pending: "站内信，{{count}} 项待处理",
+    recent: "最近的消息",
+    title: "站内信",
+    unread: "站内信，{{count}} 条未读",
+    viewAll: "打开站内信"
+  },
+  nav: {
+    inbox: "站内信"
+  }
+};
+var zh_CN_default = zhCN;
+export {
+  zh_CN_default as default
+};
+//# sourceMappingURL=zh-CN-ADVJTE2W.js.map

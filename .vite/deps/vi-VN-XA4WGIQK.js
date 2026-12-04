@@ -1,0 +1,271 @@
+import "./chunk-SNAQBZPT.js";
+
+// node_modules/.pnpm/@nocobase+app-plugin-notification@2.0.0-beta.14_b065ce1ce42168ae2b8a1eca1e255649/node_modules/@nocobase/app-plugin-notification/dist/client/locales/vi-VN.js
+var viVN = {
+  templates: {
+    title: "Mẫu thông báo",
+    coverage: "Các thông báo hệ thống tự động gửi và nội dung của chúng. Thông báo do quy trình làm việc hoặc mã tùy chỉnh gửi có thể không được liệt kê. Trang này chỉ để xem.",
+    filters: "Lọc mẫu",
+    search: "Tìm kiếm mẫu",
+    category: "Danh mục",
+    channel: "Kênh",
+    all: "Tất cả",
+    details: "Chi tiết mẫu",
+    close: "Đóng",
+    providedBy: "Cung cấp bởi {{name}}",
+    trigger: "Khi nào được gửi",
+    recipients: "Ai nhận được",
+    businessRule: "Điều kiện gửi",
+    languagePolicy: "Ngôn ngữ",
+    combined: "Một thông báo chứa tất cả ngôn ngữ ({{languages}}). Mọi người nhận đều nhận được cùng một nội dung.",
+    singleLocale: "Chỉ gửi bằng {{language}}.",
+    status: "Kênh gửi",
+    statusHelp: "Cho biết mỗi kênh đã được thiết lập hay chưa. Không kiểm tra kết nối và không xác nhận rằng tin nhắn được gửi đến nơi.",
+    configured: "Đã thiết lập",
+    unconfigured: "Chưa thiết lập",
+    enabled: "Bật",
+    disabled: "Tắt",
+    variables: "Biến",
+    variablesHelp: "Các chỗ trống sẽ được thay bằng giá trị thực khi gửi thông báo.",
+    language: "Ngôn ngữ",
+    synthetic: "Dùng dữ liệu mẫu giả định. Xem trước không bao giờ gửi thông báo.",
+    definition: "Mẫu có biến",
+    preview: "Xem trước",
+    html: "Phiên bản HTML (hiển thị dưới dạng mã)",
+    technical: "Thông tin kỹ thuật",
+    templateId: "ID mẫu",
+    package: "Gói",
+    channelNames: "Tên kênh",
+    channelTypes: {
+      inApp: "Tin nhắn trong ứng dụng",
+      email: "Email"
+    },
+    loading: "Đang tải…",
+    failed: "Không thể tải các mẫu.",
+    forbidden: "Bạn không có quyền xem mẫu thông báo.",
+    notFound: "Mẫu này không còn tồn tại.",
+    retry: "Thử lại",
+    empty: "Chưa có mẫu thông báo nào.",
+    noResults: "Không có mẫu nào khớp với bộ lọc này."
+  },
+  logs: {
+    deliveryOperations: "Hoạt động giao hàng",
+    recipeDescription: "Theo dõi từng lần chuyển giao kênh và mọi nỗ lực của nhà cung cấp.",
+    redacted: "Nội dung thư, người nhận và mã thông báo cho thuê được sắp xếp lại.",
+    providerAttempts: "Các nỗ lực của nhà cung cấp",
+    eyebrow: "Thông báo",
+    title: "Nhật ký thông báo",
+    description: "Theo dõi việc gửi thông báo và mọi nỗ lực của nhà cung cấp. Nội dung thư, người nhận và mã thông báo cho thuê được sắp xếp lại.",
+    refreshing: "Sảng khoái…",
+    refresh: "Làm mới",
+    deliveriesShown: "Đã giao hàng",
+    needAttention: "Cần chú ý",
+    unavailable: "Nhật ký không có sẵn",
+    recent: "Thông báo gần đây",
+    loading: "Đang tải lịch sử giao hàng…",
+    emptyTitle: "Chưa có chuyến giao hàng nào",
+    emptyDescription: "Hồ sơ giao hàng sẽ xuất hiện ở đây sau khi thông báo được gửi.",
+    expand: "Mở rộng thông báo",
+    collapse: "Thông báo thu gọn",
+    noDeliveries: "Không có chuyến giao hàng nào được ghi nhận.",
+    noAttempts: "Không có nỗ lực nào được ghi lại.",
+    columns: {
+      source: "Nguồn",
+      notificationId: "ID thông báo",
+      status: "Trạng thái",
+      deliveries: "Giao hàng",
+      created: "Đã tạo",
+      channel: "Kênh",
+      provider: "Nhà cung cấp",
+      attempts: "Nỗ lực",
+      updated: "Đã cập nhật"
+    }
+  },
+  status: {
+    pending: "đang chờ xử lý",
+    processing: "đang xử lý",
+    completed: "đã hoàn thành",
+    partial: "một phần",
+    failed: "thất bại",
+    unknown: "không rõ",
+    preparing: "chuẩn bị",
+    submitting: "gửi",
+    retrying: "đang thử lại",
+    accepted: "đã được chấp nhận"
+  },
+  errors: {
+    requestFailed: "Yêu cầu thông báo không thành công.",
+    inAppRecipientNotFound: "Người nhận thông báo trong ứng dụng không tồn tại."
+  },
+  common: {
+    close: "Close",
+    cancel: "Cancel"
+  },
+  nav: {
+    notifications: "Thông báo",
+    notificationsDescription: "Channels, notification kinds and the delivery log.",
+    preferencesDescription: "Choose how you receive each kind of notification."
+  },
+  authorization: {
+    section: "Tin nhắn",
+    title: "Thông báo",
+    read: "Xem",
+    manage: "Quản lý"
+  },
+  settings: {
+    title: "Thông báo",
+    description: "The channels notifications go out on, the kinds the system sends, and every delivery. Channels are set in config.yml; this page is read-only apart from test sends and retries.",
+    tabs: {
+      channels: "Channels",
+      kinds: "Notification kinds",
+      deliveries: "Delivery log"
+    },
+    loading: "Loading…",
+    retryLoad: "Retry",
+    errors: {
+      forbidden: "You do not have permission to view notification settings.",
+      notFound: "This item no longer exists.",
+      failed: "Could not load. Check your connection and retry."
+    }
+  },
+  channels: {
+    configuration: "Configuration",
+    builtin: "Built in · no setup required",
+    guideTitle: "Add or change a channel",
+    promptTitle: "Development agent prompt",
+    copyPrompt: "Copy prompt",
+    copied: "Prompt copied.",
+    manualCopy: "Select the prompt and copy it manually.",
+    agentPrompt: "Configure {{type}} in this NocoBase application. Check the installed notification plugins and use the application configuration mechanism for {{fields}}. Map secrets explicitly from the deployment environment. Keep credentials out of version control. Explain which files and environment variables change, how to restart, and who will receive the channel test.",
+    retryPrompt: "Review notification.retry in config.yml. Set maxAttempts (including the initial attempt) and intervalMs to the requested values. Explain the resulting number of retries and how to apply the configuration.",
+    failureSummary: "Failed deliveries in the last 24 hours: {{count}}.",
+    guideTypes: {
+      email: "Email",
+      "feishu-webhook": "Feishu group",
+      "dingtalk-webhook": "DingTalk group",
+      "web-push": "Browser push",
+      sms: "SMS",
+      retry: "Retry policy"
+    },
+    title: "Channels",
+    failing: "Failed deliveries on {{channel}} in the last 24 hours: {{count}}.",
+    showFailures: "Show failures",
+    empty: "No channels are configured. Add one under notification.channels in config.yml.",
+    columns: {
+      name: "Channel",
+      type: "Type and configuration",
+      contributor: "Provided by",
+      last24h: "Last 24 hours"
+    },
+    reachesUsers: "Reaches users",
+    groupOnly: "Group or address only",
+    disabled: "Disabled",
+    failedCount: "{{count}} failed",
+    acceptedCount: "{{count}} accepted",
+    test: "Test",
+    fromConfig: "From config.yml",
+    fromDefault: "Default",
+    delivery: {
+      title: "Delivery",
+      retry: "Retries",
+      noRetry: "No automatic retry after failure",
+      retryValue: "Up to {{count}} attempts, {{seconds}} s apart",
+      retryHint: "Set with notification.retry in config.yml.",
+      jobs: "Jobs",
+      jobsHint: "Deliveries run as background jobs on this configuration."
+    },
+    howTo: "Channel configuration guide",
+    howToHint: "Add a channel under notification.channels in config.yml and restart the application. A channel type comes from an installed plugin; secrets belong in environment variables.",
+    testTitle: "Test {{channel}}",
+    testToYou: "Sends a test notification to you only, on your own account or devices. It appears in the delivery log.",
+    testToGroup: "Sends one test message to the group or address this channel is set up with. It appears in the delivery log.",
+    testSend: "Send test",
+    testSent: "Test request {{id}}",
+    testFailed: "The test could not be sent."
+  },
+  kinds: {
+    policies: {
+      required: "Always",
+      on: "On by default",
+      off: "Off by default"
+    },
+    adjustable: "People can change: {{channels}}",
+    notAdjustable: "People cannot change it",
+    sentDirectly: "Sent directly to configured channels",
+    sentLast7Days: "Sent {{count}} in 7 days",
+    policyTitle: "Channel policy",
+    personCanChange: "each person can change it"
+  },
+  channelTypes: {
+    "in-app": "In-app messages",
+    email: "Email",
+    "web-push": "Browser push",
+    sms: "SMS",
+    im: "Group chat"
+  },
+  deliveries: {
+    filters: "Filter deliveries",
+    outcome: "Result",
+    all: "All",
+    outcomes: {
+      failed: "Failed",
+      retrying: "Retrying",
+      unknown: "Result unknown",
+      pending: "Pending",
+      accepted: "Accepted"
+    },
+    channel: "Channel",
+    kind: "Notification kind",
+    time: "Time",
+    ranges: {
+      "24h": "Last 24 hours",
+      "7d": "Last 7 days",
+      "30d": "Last 30 days",
+      all: "All time"
+    },
+    search: "Recipient or source ID",
+    columns: {
+      time: "Time",
+      notification: "Notification",
+      channel: "Channel",
+      recipient: "Recipient",
+      result: "Result",
+      attempts: "Attempts"
+    },
+    directSend: "Direct send",
+    loadMore: "Load more",
+    empty: "No deliveries match these filters.",
+    details: "Delivery details",
+    source: "Source",
+    idempotencyKey: "Idempotency key",
+    nextRun: "Next attempt",
+    lastError: "Last error",
+    unknownHint: "The provider did not confirm the result. It may have been delivered; retrying could send it twice.",
+    attempts: "Attempts",
+    attempt: "Attempt {{sequence}}",
+    noAttempts: "No attempts yet.",
+    audits: "Retry audit",
+    retry: "Retry",
+    retryHint: "Only failed deliveries can be retried.",
+    retryTitle: "Retry delivery",
+    retryDescription: "Sends this delivery again on {{channel}}. The reason is kept in the retry audit.",
+    reason: "Reason",
+    retryFailed: "The delivery could not be retried."
+  },
+  preferences: {
+    title: "Thông báo",
+    description: "Choose where you receive each kind of notification. Changes are saved automatically.",
+    notification: "Notification",
+    required: "Always sent",
+    requiredHint: "Required channels are set by the notification policy.",
+    emailHint: "Email goes to your account email address.",
+    pushHint: "Browser push reaches the devices you turned it on for below.",
+    empty: "There are no notifications you can choose for yet.",
+    saveFailed: "Your choice could not be saved."
+  }
+};
+var vi_VN_default = viVN;
+export {
+  vi_VN_default as default
+};
+//# sourceMappingURL=vi-VN-XA4WGIQK.js.map

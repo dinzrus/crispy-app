@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/components/ui/badge.tsx", "../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/components/ui/input.tsx", "../../node_modules/.pnpm/@nocobase+app-plugin-agents@2.0.0-beta.25_28eacf2725d08dec73a77edcc5f51bec/node_modules/@nocobase/app-plugin-agents/client/components/ui/separator.tsx"],
+  "sourcesContent": [null, null, null],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;AAMA,IAAM,oBAAoB,IACxB,8eACA;EACE,UAAU;IACR,SAAS;MACP,SAAS;MACT,WACE;MACF,aACE;MACF,SACE;MACF,OACE;MACF,MAAM;;;EAGV,iBAAiB;IACf,SAAS;;CAEZ;AAGH,SAAS,cAAc,OAUtB;AACC,SAAO,kBAAkB,KAAgD;AAC3E;AAEA,SAAS,MAAM,EACb,WACA,UAAU,WACV,QACA,GAAG,MAAK,GAE0B;AAClC,SAAO,UAAU;IACf,gBAAgB;IAChB,OAAO,WACL;MACE,WAAW,GAAG,cAAc,EAAE,QAAO,CAAE,GAAG,SAAS;OAErD,KAAK;IAEP;IACA,OAAO;MACL,MAAM;MACN;;GAEH;AACH;A;;;AC3DA,SAASA,OAAM,EACb,WACA,MACA,GAAG,MAAK,GACsB;AAC9B,aACE,mBAAAC,KAAC,OAAc,EACb,MAAU,aACA,SACV,WAAW,GACT,+oBACA,SAAS,GACV,GACG,MAAK,CAAA;AAGf;A;;;ACjBA,SAASC,WAAU,EACjB,WACA,cAAc,cACd,GAAG,MAAK,GACiB;AACzB,aACE,oBAAAC,KAAC,WAAkB,EAAA,aACP,aACV,aACA,WAAW,GACT,gHACA,SAAS,GACV,GACG,MAAK,CAAA;AAGf;",
+  "names": ["Input", "_jsx", "Separator", "_jsx"]
+}
