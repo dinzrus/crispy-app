@@ -71,8 +71,20 @@ describe('app client routes', () => {
       { name: 'expenses', authorizedAs: 'expenses.records' },
       { name: 'expense-new', authorizedAs: 'expenses.records' },
       { name: 'expense-edit', authorizedAs: 'expenses.records' },
+      // Carts are their own object: who owns and drives a cart is administrative, so the list has its own grant.
+      { name: 'carts', authorizedAs: 'carts.records' },
+      { name: 'cart-new', authorizedAs: 'carts.records' },
+      { name: 'cart-edit', authorizedAs: 'carts.records' },
+      // The sales book and its overlays carry their own grant; the P&L page is its own.
+      { name: 'sales', authorizedAs: 'sales.records' },
+      { name: 'sale-new', authorizedAs: 'sales.records' },
+      { name: 'sale-edit', authorizedAs: 'sales.records' },
+
+      // The per-cart summary reads the sales grant, so granting it grants revenue.
+      { name: 'sales-summary', authorizedAs: 'sales.summary' },
       // Reports are their own page grant, but read the same expense book.
       { name: 'reports', authorizedAs: 'reports' },
+      { name: 'profit', authorizedAs: 'reports.profit' },
       { name: 'settingsHome', authorizedAs: null },
       { name: 'settingsUsers', authorizedAs: 'user:*' },
       { name: 'settingsUserCreate', authorizedAs: 'user:*' },

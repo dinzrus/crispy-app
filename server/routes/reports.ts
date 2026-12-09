@@ -22,7 +22,10 @@ import { Hono } from 'hono';
 import { z } from 'zod';
 
 import { csvDocument } from '../csv.js';
+import { centsOf } from '../money.js';
 import { EXPENSES_RESOURCE } from '../expenses-resources.js';
+import { SALES_RESOURCE } from '../sales-resources.js';
+import { LedgerService } from '../providers/ledger.js';
 import { EXPENSE_CATEGORIES } from '../providers/expenses.js';
 import {
   REPORT_KINDS,
@@ -39,6 +42,21 @@ const ReportQuerySchema = z.object({
   from: Day.optional(),
   to: Day.optional(),
 });
+const ProfitMonth = z.object({
+  key: z.string(),
+  revenue: z.string(),
+  cost: z.string(),
+  net: z.string(),
+  margin: z.string().nullable(),
+  revenueCount: z.number().int(),
+  costCount: z.number().int(),
+});
+const ProfitQuerySchema = z.object({
+  q: z.string().trim().max(120).optional(),
+  from: Day.optional(),
+  to: Day.optional(),
+});
+
 const ReportRow = z.object({
   key: z.string().nullable(),
   total: z.string(),
@@ -54,6 +72,8 @@ const ReportMeta = z.object({
 });
 
 const DENIED = 'Viewing expenses is not allowed.';
+const SALES_DENIED =
+  'Reading revenue requires the Sales View action as well as the Expenses View action.';
 
 /** Authorize reading the book; return the `expenses` Repository policy it grants, or refuse. */
 async function authorizeView(
@@ -72,6 +92,29 @@ async function authorizeView(
       message: DENIED,
     });
   return expensesPolicy;
+}
+
+/**
+ * Authorize the profit-and-loss view, which reads both books. It needs both grants: costs and revenue are separate
+ * jobs in this business, and a report that nets them is only for someone trusted with each.
+ */
+async function authorizeBoth(
+  authz: AuthorizationContext,
+): Promise<{ expenses: RepositoryPolicy; sales: RepositoryPolicy }> {
+  const expenses = await authorizeView(authz);
+  const decision = await authz.authorize({
+    resource: { type: 'composite', id: SALES_RESOURCE },
+    action: 'view',
+  });
+  const sales = decision.conditions?.database?.sales;
+  if (decision.effect === 'deny' || !sales)
+    throw new ApiError({
+      status: 'PERMISSION_DENIED',
+      reason: 'SALES_VIEW_DENIED',
+      domain: 'sales',
+      message: SALES_DENIED,
+    });
+  return { expenses, sales };
 }
 
 /**
@@ -101,6 +144,34 @@ export const reportsRoutes = defineApiRoutes((app: Application) => {
   const authz = app.container.resolve(authorizationToken);
 
   router.use('*', auth.required(), authz.middleware());
+
+  /**
+   * Revenue against cost, month by month. Declared before `/summary` so the fixed path is matched first; it reads both
+   * books, so it authorizes both.
+   */
+  router.get(
+    '/profit',
+    describeRoute({
+      tags: ['Reports'],
+      summary: 'Monthly revenue against cost',
+      operationId: 'reportsProfit',
+      description:
+        'Requires both the Expenses View and the Sales View actions: the report nets costs against revenue. `from`/`to` bound both books inclusively.',
+      responses: {
+        200: listResponse(ProfitMonth),
+        ...apiErrorResponses,
+      },
+    }),
+    apiValidator('query', ProfitQuerySchema),
+    async (c) => {
+      const query = c.req.valid('query');
+      const result = await new LedgerService(connection).profitAndLoss(
+        query,
+        await authorizeBoth(c.get('authz')),
+      );
+      return c.json({ data: result.months, meta: { total: result.totals } });
+    },
+  );
 
   router.get(
     '/summary',
@@ -196,11 +267,18 @@ function toCsv(reportKind: ReportQuery['report'], report: Report): string {
   return csvDocument([label, 'Expenses', 'Total (PHP)', 'Share (%)'], rows);
 }
 
-/** One decimal of the total; a zeroed book shares nothing out. */
+/**
+ * One decimal of the total, computed from exact cents with one deliberate rounding step. A zeroed book shares
+ * nothing out rather than dividing by zero.
+ */
 function shareOf(total: string, whole: string): string {
-  const wholeAmount = Number(whole);
-  if (wholeAmount === 0) return '0.0';
-  return ((Number(total) / wholeAmount) * 100).toFixed(1);
+  const denominator = centsOf(whole);
+  if (denominator === 0n) return '0.0';
+  // Tenths of a percent, rounded half up, in integer arithmetic.
+  const tenths =
+    (centsOf(total) * 1000n * 2n + denominator) / (denominator * 2n);
+  const digits = tenths.toString().padStart(2, '0');
+  return `${digits.slice(0, -1)}.${digits.slice(-1)}`;
 }
 
 /** The download's name, naming the report and the span it covers so two exports never collide. */

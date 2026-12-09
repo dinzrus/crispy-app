@@ -1,10 +1,10 @@
 import type { DatabaseConnection, RepositoryPolicy } from '@nocobase/db';
 
 import type { Expense } from '../expenses-resources.js';
+import { centsOf, moneyOf, toMoney } from '../money.js';
 import {
   buildExpenseFilter,
   EXPENSE_CATEGORIES,
-  toMoney,
   type ExpenseListQuery,
 } from './expenses.js';
 
@@ -153,26 +153,4 @@ function monthOf(value: unknown): string {
 
 function categoryRank(key: string | null): number {
   return CATEGORY_ORDER.get(key ?? '') ?? EXPENSE_CATEGORIES.length;
-}
-
-/**
- * Decimal text as integer cents. SQLite may return `4300` or `4300.75`; both become the same exact amount, and no
- * intermediate floating-point addition can drift.
- */
-function centsOf(value: string | number | null | undefined): bigint {
-  const text = value === null || value === undefined ? '0' : String(value);
-  const negative = text.startsWith('-');
-  const digits = negative ? text.slice(1) : text;
-  const [whole = '0', fraction = ''] = digits.split('.');
-  const cents =
-    BigInt(whole || '0') * 100n + BigInt(`${fraction}00`.slice(0, 2));
-  return negative ? -cents : cents;
-}
-
-function moneyOf(cents: bigint): string {
-  const negative = cents < 0n;
-  const absolute = negative ? -cents : cents;
-  const whole = absolute / 100n;
-  const fraction = String(absolute % 100n).padStart(2, '0');
-  return `${negative ? '-' : ''}${whole}.${fraction}`;
 }

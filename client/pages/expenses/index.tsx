@@ -39,7 +39,7 @@ import {
 import { useUrlSearch } from '#hooks/use-url-search';
 
 import { DateRangePicker } from '#components/date-range-picker';
-import { ExpenseDeleteDialog } from './expense-delete-dialog.js';
+import { RecordDeleteDialog } from '#components/record-delete-dialog';
 import { ExportButton } from './export-button.js';
 import { EXPENSE_CATEGORIES, type Expense, type ExpenseList } from './types.js';
 import { formatAmount, formatDay } from './format.js';
@@ -465,12 +465,14 @@ export default function ExpensesPage(): ReactElement {
           )}
         />
       )}
-      <ExpenseDeleteDialog
+      <RecordDeleteDialog
         open={deletion.open}
         onOpenChange={(open) =>
           setDeletion((current) => ({ ...current, open }))
         }
-        expense={deletion.expense}
+        path='expenses'
+        record={deletion.expense}
+        copy={{ copy: 'expenses', label: deletion.expense?.title ?? '' }}
         onDeleted={() => {
           setDeletion({ open: false, expense: deletion.expense });
           focusSearchAfterReloadRef.current = true;

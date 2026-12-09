@@ -20,13 +20,25 @@ import {
 } from '#components/ui/alert-dialog';
 import { Spinner } from '#components/ui/spinner';
 
-import type { Expense } from './types.js';
+/**
+ * The translation keys one record kind needs to confirm a deletion. Both books use this dialog, so the wording lives
+ * with the caller's locale group rather than in here.
+ */
+export interface DeleteDialogCopy {
+  /** Prefix for the delete wording, such as `expenses`. */
+  readonly copy: 'expenses' | 'sales' | 'carts';
+  /** How the record is named in the title, such as a title or a day and channel. */
+  readonly label: string;
+}
 
-export interface ExpenseDeleteDialogProps {
+export interface RecordDeleteDialogProps {
   readonly open: boolean;
   readonly onOpenChange: (open: boolean) => void;
-  /** The expense to delete. Kept after closing so the title does not go blank during the exit animation. */
-  readonly expense: Pick<Expense, 'id' | 'title'> | null;
+  /** The API collection the record belongs to, such as `expenses` or `sales`. */
+  readonly path: string;
+  /** The record to delete. Kept after closing so the title does not go blank during the exit animation. */
+  readonly record: { readonly id: string } | null;
+  readonly copy: DeleteDialogCopy;
   readonly onDeleted: () => void;
   /** Verify the book after an uncertain response without replaying the delete. */
   readonly onUncertain: () => void;
@@ -36,13 +48,15 @@ export interface ExpenseDeleteDialogProps {
  * Confirms one deletion. The list's own `reload` runs after the outcome, so a delete made by someone else (404) also
  * leaves the rows consistent with the server.
  */
-export function ExpenseDeleteDialog({
+export function RecordDeleteDialog({
   open,
   onOpenChange,
-  expense,
+  path,
+  record,
+  copy,
   onDeleted,
   onUncertain,
-}: ExpenseDeleteDialogProps): ReactElement {
+}: RecordDeleteDialogProps): ReactElement {
   const { t } = useTranslation();
   const api = useApiClient();
   const toaster = useToaster();
@@ -50,21 +64,20 @@ export function ExpenseDeleteDialog({
   const [error, setError] = useState<
     'sessionExpired' | 'forbidden' | 'requestFailed'
   >();
+  const ns = copy.copy;
 
-  async function confirmDelete(
-    target: Pick<Expense, 'id' | 'title'>,
-  ): Promise<void> {
+  async function confirmDelete(target: { readonly id: string }): Promise<void> {
     setPending(true);
     setError(undefined);
     try {
       await api.request({
-        path: `expenses/${encodeURIComponent(target.id)}`,
+        path: `${path}/${encodeURIComponent(target.id)}`,
         method: 'DELETE',
         headers: { 'Idempotency-Key': `${Date.now()}.${createUuid()}` },
       });
       toaster.show({
         type: 'success',
-        title: t('expenses.deleted', { title: target.title }),
+        title: t(`${ns}.deleted`, { title: copy.label }),
       });
     } catch (caught: unknown) {
       const status = caught instanceof ApiClientError ? caught.status : 0;
@@ -87,7 +100,7 @@ export function ExpenseDeleteDialog({
       // 404: someone else already deleted it. What the user wanted has happened.
       toaster.show({
         type: 'info',
-        title: t('expenses.alreadyDeleted', { title: target.title }),
+        title: t(`${ns}.alreadyDeleted`, { title: copy.label }),
       });
     }
     setPending(false);
@@ -106,10 +119,10 @@ export function ExpenseDeleteDialog({
       <AlertDialogContent>
         <AlertDialogHeader>
           <AlertDialogTitle>
-            {t('expenses.deleteTitle', { title: expense?.title ?? '' })}
+            {t(`${ns}.deleteTitle`, { title: copy.label })}
           </AlertDialogTitle>
           <AlertDialogDescription>
-            {t('expenses.deleteHint')}
+            {t(`${ns}.deleteHint`)}
           </AlertDialogDescription>
         </AlertDialogHeader>
         {error === 'sessionExpired' ? (
@@ -117,13 +130,13 @@ export function ExpenseDeleteDialog({
         ) : error ? (
           <p role='alert' className='text-sm text-destructive'>
             {error === 'forbidden'
-              ? t('expenses.forbidden')
-              : t('expenses.deleteFailed')}
+              ? t(`${ns}.forbidden`)
+              : t(`${ns}.deleteFailed`)}
           </p>
         ) : null}
         <AlertDialogFooter>
           <AlertDialogCancel disabled={pending}>
-            {t('expenses.cancel')}
+            {t(`${ns}.cancel`)}
           </AlertDialogCancel>
           <AlertDialogAction
             variant='destructive'
@@ -131,11 +144,11 @@ export function ExpenseDeleteDialog({
               pending || (error !== undefined && error !== 'requestFailed')
             }
             onClick={() => {
-              if (expense) void confirmDelete(expense);
+              if (record) void confirmDelete(record);
             }}
           >
             {pending ? <Spinner data-icon='inline-start' /> : null}
-            {pending ? t('expenses.deleting') : t('expenses.deleteConfirm')}
+            {pending ? t(`${ns}.deleting`) : t(`${ns}.deleteConfirm`)}
           </AlertDialogAction>
         </AlertDialogFooter>
       </AlertDialogContent>

@@ -8,6 +8,34 @@ export const permissionWorkspaceSelection: PermissionWorkspaceSelection = {
   business: [
     {
       type: 'composite',
+      id: 'carts.records',
+      actions: ['view', 'create', 'edit', 'delete'],
+      actionDescriptions: {
+        view: { key: 'carts.permissions.view' },
+        create: { key: 'carts.permissions.create' },
+        edit: { key: 'carts.permissions.edit' },
+        delete: { key: 'carts.permissions.delete' },
+      },
+      scopeOrder: ['allRecords', 'recordsICreated'],
+      scopeSubsets: { allRecords: ['recordsICreated'] },
+      scopeTitles: { carts: { key: 'carts.title' } },
+    },
+    {
+      type: 'composite',
+      id: 'sales.records',
+      actions: ['view', 'create', 'edit', 'delete'],
+      actionDescriptions: {
+        view: { key: 'sales.permissions.view' },
+        create: { key: 'sales.permissions.create' },
+        edit: { key: 'sales.permissions.edit' },
+        delete: { key: 'sales.permissions.delete' },
+      },
+      scopeOrder: ['allRecords', 'recordsICreated'],
+      scopeSubsets: { allRecords: ['recordsICreated'] },
+      scopeTitles: { sales: { key: 'sales.title' } },
+    },
+    {
+      type: 'composite',
       id: 'expenses.records',
       actions: ['view', 'create', 'edit', 'delete'],
       actionDescriptions: {
@@ -22,8 +50,12 @@ export const permissionWorkspaceSelection: PermissionWorkspaceSelection = {
     },
   ],
   pages: {
+    carts: { primary: ['carts.records'] },
     expenses: { primary: ['expenses.records'] },
+    sales: { primary: ['sales.records'] },
+    'sales-summary': { primary: ['sales.records'] },
     // Reports read the same book through the same grant, so the menu warns when View is missing.
-    reports: { primary: ['expenses.records'] },
+    // The P&L nets both books, so the page needs both grants and the menu warns when either is missing.
+    profit: { primary: ['expenses.records', 'sales.records'] },
   },
 };

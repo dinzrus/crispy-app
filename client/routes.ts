@@ -1,5 +1,12 @@
 import databaseExplorerRoutes from './pages/settings/database-explorer/routes.js';
-import { ChartColumn, ReceiptText } from 'lucide-react';
+import {
+  Banknote,
+  ChartBar,
+  ChartColumn,
+  ReceiptText,
+  ShoppingCart,
+  TrendingUp,
+} from 'lucide-react';
 import personalSettingsRoutes from './pages/me/routes.js';
 import workflowSettingsRoutes from './pages/settings/workflows/routes.js';
 import settingsShellRoutes from './pages/settings/shell-routes.js';
@@ -43,6 +50,63 @@ const appRoutes: AppClientRouteContribution = defineAppRoutes([
     ],
   },
   {
+    name: 'carts',
+    path: '/carts',
+    auth: 'required',
+    authz: {
+      resource: { type: 'page', id: 'carts.records' },
+      action: 'access',
+    },
+    navigation: { title: 'navigation.carts', icon: ShoppingCart },
+    componentLoader: () => import('./pages/carts/index.js'),
+    children: [
+      {
+        name: 'cart-new',
+        path: 'new',
+        componentLoader: () => import('./pages/carts/new.js'),
+      },
+      {
+        name: 'cart-edit',
+        path: 'edit/:cartId',
+        componentLoader: () => import('./pages/carts/edit.js'),
+      },
+    ],
+  },
+  {
+    name: 'sales',
+    path: '/sales',
+    auth: 'required',
+    authz: {
+      resource: { type: 'page', id: 'sales.records' },
+      action: 'access',
+    },
+    navigation: { title: 'navigation.sales', icon: Banknote },
+    componentLoader: () => import('./pages/sales/index.js'),
+    children: [
+      {
+        name: 'sale-new',
+        path: 'new',
+        componentLoader: () => import('./pages/sales/new.js'),
+      },
+      {
+        name: 'sale-edit',
+        path: 'edit/:saleId',
+        componentLoader: () => import('./pages/sales/edit.js'),
+      },
+    ],
+  },
+  {
+    name: 'sales-summary',
+    path: '/sales-summary',
+    auth: 'required',
+    authz: {
+      resource: { type: 'page', id: 'sales.summary' },
+      action: 'access',
+    },
+    navigation: { title: 'navigation.salesSummary', icon: ChartBar },
+    componentLoader: () => import('./pages/sales-summary/index.js'),
+  },
+  {
     name: 'reports',
     path: '/reports',
     auth: 'required',
@@ -52,6 +116,17 @@ const appRoutes: AppClientRouteContribution = defineAppRoutes([
     },
     navigation: { title: 'navigation.reports', icon: ChartColumn },
     componentLoader: () => import('./pages/reports/index.js'),
+  },
+  {
+    name: 'profit',
+    path: '/profit',
+    auth: 'required',
+    authz: {
+      resource: { type: 'page', id: 'reports.profit' },
+      action: 'access',
+    },
+    navigation: { title: 'navigation.profit', icon: TrendingUp },
+    componentLoader: () => import('./pages/profit/index.js'),
   },
   {
     auth: 'guest',

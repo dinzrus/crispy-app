@@ -8,6 +8,7 @@ import {
 } from '@nocobase/db';
 import { randomUUID } from 'node:crypto';
 
+import { toMoney } from '../money.js';
 import type { Expense } from '../expenses-resources.js';
 
 /** The most rows one export carries. A larger book is exported month by month instead. */
@@ -48,21 +49,8 @@ export interface ExpenseListQuery {
   pageSize?: number;
 }
 
-/**
- * Decimal text with exactly two fraction digits. SQLite returns `4300` for a `4300.00` cell, and the book always shows
- * cents, so the API states the precision instead of leaving every client to pad it.
- */
-export function toMoney(value: string | number | null | undefined): string {
-  const text = value === null || value === undefined ? '0' : String(value);
-  const negative = text.startsWith('-');
-  const digits = negative ? text.slice(1) : text;
-  const [whole = '0', fraction = ''] = digits.split('.');
-  const cents = `${fraction}00`.slice(0, 2);
-  return `${negative ? '-' : ''}${whole}.${cents}`;
-}
-
 /** A stored row with its amount stated as two decimal places. */
-function money(row: Expense): Expense {
+export function money(row: Expense): Expense {
   return { ...row, amount: toMoney(row.amount) };
 }
 
